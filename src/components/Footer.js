@@ -41,10 +41,10 @@ export default function Footer() {
           {/* Brand column */}
           <div className="md:col-span-5">
             <img
-              src="/logo/Exercise Bikes Test  logo svg - balck1.png"
-              alt="WalkingPad Reviews"
+              src="https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise_Bikes+Test+_logo_svg_white.png"
+              alt="Exercise Bikes Test Logo"
               className="h-12 w-auto object-contain mb-8"
-              style={{ filter: 'brightness(0) invert(1)' }}
+              // style={{ filter: 'brightness(0) invert(1)' }}
             />
             <p className="text-neutral-500 text-sm leading-relaxed max-w-sm font-light">
               {locale === 'en'

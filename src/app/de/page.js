@@ -11,8 +11,8 @@ import CustomerReviews from '@/components/homepage/CustomerReviews';
 
 export async function generateMetadata() {
   return {
-    title: 'Heimtrainer Bewertungen - Experten Tests & Bewertungen',
-    description: 'Unabhängige Heimtrainer-Bewertungen von zertifizierten Fitness-Profis. Umfassende Tests für Leistung, Haltbarkeit und Wert. Finden Sie das beste Heimtrainer für Ihre Bedürfnisse.',
+    title: 'Beste Heimtrainer 2026: Getestet & bewertet von Profis',
+    description: 'Wir haben 60+ Heimtrainer mit zertifizierten Fitness-Profis getestet. Vergleichen Sie geprüfte Bewertungen zu Leistung, Lautstärke, Komfort und Preis-Leistung.',
     keywords: 'Heimtrainer Tests, Heimtrainer Bewertungen, beste Heimtrainer 2025, Fitnessgeräte Tests, Heimtrainer Kaufratgeber',
     openGraph: {
       title: 'Heimtrainer Tests - Experten Heimtrainer Tests & Bewertungen 2025',
@@ -20,7 +20,7 @@ export async function generateMetadata() {
       type: 'website',
     },
     icons: {
-      icon: '/logo/Exercise Bikes Test Fav 1.png'
+      icon: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise+Bikes+Test+Fav+1.png'
         },
   };
 }

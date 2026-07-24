@@ -25,18 +25,18 @@ export default function LayoutWrapper({ children }) {
   const metadata = useMemo(() => {
     if (currentLocale === 'de') {
       return {
-        title: 'WalkingpadTests - Experten Walkingpad Tests & Bewertungen',
+        title: 'Exercise Bikes Test - Experten Exercise Bike Tests & Bewertungen',
         description: 'Unabhängige Bewertungen von zertifizierten Fitnessexperten, die jedes Gerät auf Leistung, Haltbarkeit und Wertigkeit prüfen.',
         icons: {
-          icon: '/logo/Exercise Bikes Test Fav 1.png'
+          icon: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise+Bikes+Test+Fav+1.png'
             },
       };
     }
     return {
-      title: 'WalkingpadReviews - Expert Walkingpad Testing & Reviews',
-      description: 'Independent Walkingpad reviews from certified fitness professionals. Comprehensive testing for performance, durability, and value.',
+      title: 'Exercise Bikes Test - Expert Exercise Bike Testing & Reviews',
+      description: 'Independent exercise bike reviews from certified fitness professionals. Comprehensive testing for performance, durability, and value.',
       icons: {
-        icon: '/logo/Exercise Bikes Test Fav 1.png'
+        icon: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise+Bikes+Test+Fav+1.png'
           },
     };
   }, [currentLocale]);
@@ -44,10 +44,10 @@ export default function LayoutWrapper({ children }) {
   // On server-side or before mount, use default English to prevent hydration mismatch
   const safeLocale = mounted ? currentLocale : 'en';
   const safeMetadata = mounted ? metadata : {
-    title: 'WalkingpadReviews - Expert Walkingpad Testing & Reviews',
-    description: 'Independent Walkingpad reviews from certified fitness professionals. Comprehensive testing for performance, durability, and value.',
+    title: 'Exercise Bikes Test - Expert Exercise Bike Testing & Reviews',
+    description: 'Independent exercise bike reviews from certified fitness professionals. Comprehensive testing for performance, durability, and value.',
     icons: {
-      icon: '/logo/Exercise Bikes Test Fav 1.png'
+      icon: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise+Bikes+Test+Fav+1.png'
         },
   };
   // On mounting, add Google Tag Manager script to body

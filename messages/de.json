@@ -173,7 +173,8 @@
     "whatWeDontLike": "Was uns nicht gefällt",
     "finalVerdict": "Fazit",
     "userFeedback": "Nutzer-Feedback",
-    "buyNow": "Produkt ansehen"
+    "buyNow": "Produkt ansehen",
+    "buyOnAmazon": "Bei Amazon ansehen"
   },
   "common": {
     "loading": "Laden...",
@@ -182,3 +183,4 @@
     "rating": "Bewertung"
   }
 }
+ 

@@ -29,7 +29,7 @@ export default function BrandFAQ({ brand }) {
           <div className="inline-flex items-center gap-2 bg-primary-100 text-primary-700 text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full mb-5">
             FAQ
           </div>
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3">
             {t("title")}
           </h2>
           <div className="divider-emerald mt-4"></div>

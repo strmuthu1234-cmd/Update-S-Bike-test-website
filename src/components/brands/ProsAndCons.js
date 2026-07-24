@@ -12,7 +12,7 @@ export default function ProsAndCons({ brand }) {
           <div className="inline-flex items-center gap-2 bg-primary-50 text-primary-700 text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full mb-5">
             Evaluation
           </div>
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3">
             {t('prosAndCons')}
           </h2>
           <div className="divider-emerald mt-4"></div>

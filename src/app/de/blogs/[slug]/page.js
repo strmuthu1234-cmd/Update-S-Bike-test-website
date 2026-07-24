@@ -2,14 +2,14 @@ import { notFound } from "next/navigation";
 
 // Sample blog posts data
 const blogPosts = {
-  "best-treadmill-workouts-2025": {
+  "best-treadmill-workouts-2026": {
     title: {
       en: "Exercise Bike Reviews: Tested Indoor Cycling Advanced Bikes for Home Fitness Enthusiasts",
-      de: "10 Beste Walkingpad-Workouts für Gewichtsverlust 2025",
+      de: "10 Beste Walkingpad-Workouts für Gewichtsverlust 2026",
     },
     content: {
       en: `
-# 10 Best Treadmill Workouts for Weight Loss in 2025
+# 10 Best Treadmill Workouts for Weight Loss in 2026
 
 Treadmill workouts are one of the most effective ways to burn calories and lose weight. With the right combination of intensity, duration, and variety, you can transform your fitness routine and achieve your weight loss goals.
 
@@ -70,7 +70,7 @@ Short, intense sprints followed by active recovery periods maximize calorie burn
 The key to successful weight loss through treadmill workouts is consistency and progressive overload. Start with workouts that match your current fitness level and gradually increase intensity and duration. Remember to combine these workouts with proper nutrition for optimal results.
       `,
       de: `
-# 10 Beste Walkingpad-Workouts für Gewichtsverlust 2025
+# 10 Beste Walkingpad-Workouts für Gewichtsverlust 2026
 
 Walkingpad-Workouts sind eine der effektivsten Möglichkeiten, Kalorien zu verbrennen und Gewicht zu verlieren. Mit der richtigen Kombination aus Intensität, Dauer und Vielfalt können Sie Ihre Fitness-Routine transformieren und Ihre Gewichtsverlustziele erreichen.
 

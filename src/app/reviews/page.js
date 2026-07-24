@@ -4,11 +4,11 @@ import ReviewsPage from '@/components/reviews/ReviewsPage';
 
 export async function generateMetadata() {
   return {
-    title: 'Exercise Bike Reviews 2025 - Expert Testing & Ratings',
-    description: 'Comprehensive Exercise Bike reviews and ratings from fitness experts. Compare top brands and models to find the perfect Exercise Bike for your home gym.',
-    keywords: 'Exercise Bike reviews 2025, best Exercise Bikes, Exercise Bike comparison, fitness equipment reviews',
+    title: 'Best Smart Exercise Bikes 2026: Tested & Compared',
+    description: 'Which smart exercise bike is best? Certified pros compare Sportstech, Peloton-class and more on power accuracy, ride feel, connectivity and value.',
+    keywords: 'Exercise Bike reviews 2026, best Exercise Bikes, Exercise Bike comparison, fitness equipment reviews',
     icons: {
-      icon: '/logo/Exercise Bikes Test Fav 1.png'
+      icon: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise+Bikes+Test+Fav+1.png'
         },
   };
 }

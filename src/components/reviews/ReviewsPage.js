@@ -12,292 +12,277 @@ const allWalkingPadsData = [
     id: "sportstech SX175",
     brand: "Sportstech",
     model: "SX175",
-    slug: "SportstechSX175",
-    rating: 4.9,
+    slug: "sportstechSX175",
+    rating: 4.7,
     category: "both",
-    badge: { en: "Test Winner 2025", de: "Testsieger 2025" },
+    badge: { en: "Test Winner 2026", de: "Testsieger 2026" },
     badgeColor: "bg-green-500",
-    image: "/Model/Sportstech sx175 model.webp",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Sportstech+sx175+model.png",
     price: "599.00",
     originalPrice: null,
     features: {
-      display: { en: "23.8\" Full HD Rotating Touchscreen", de: "23,8\" Full-HD-Touchscreen drehbar" },
-      dimensions: { en: "150 × 56 × 135 cm", de: "150 × 56 × 135 cm" },
-      foldedSize: { en: "136 kg (300 lbs)", de: "n/a" },
-      weight: { en: "Auto-Resistance 100 micro-levels", de: "136 kg" },
-      flywheelMass: { en: "Optical HR + ANT+ Chest strap support", de: "n/a" },
-      resistance: { en: "Auto-Resistance 100 micro-levels", de: "Automatischer Widerstand mit 100 Mikro-Stufen" },
-      programs: { en: "4 pre-installed programs (P01–P04)", de: "4 vorinstallierte Programme (P01–P04)" },
-      heartRate: { en: "Optical HR + ANT+ Chest strap support", de: "Optischer HR-Sensor + ANT+ Brustgurt-Unterstützung" },
-      appCompatible: { en: "Wi-Fi, BT, ANT+", de: "WLAN, Bluetooth, ANT+" },
-      backrest: { en: "No", de: "Nein" },
-      driveSystem: { en: "2.5 HP Motor", de: "2.5 PS Motor" },
-      deviceWeight: { en: "n/a", de: "n/a" },
+      display: { en: "LED Knob Display + Tablet Holder", de: "LED-Drehregler + Tablet-Halterung" },
+      flywheelWeightSpec: { en: "4 kg", de: "4 kg" },
+      resistanceSystem: { en: "Stepless Magnetic (Knob)", de: "Stufenlos magnetisch (Drehregler)" },
+      noiseLevel: { en: "Very quiet, no friction", de: "Sehr leise, keine Reibung" },
+      weight: { en: "120 kg", de: "120 kg" },
+      appCompatible: { en: "Sportstech Live + Kinomap", de: "Sportstech Live + Kinomap" },
+      valueForMoney: { en: "★ Best value · <€300 · no subscription", de: "★ Bestes Preis-Leistungs-Verhältnis · <300 € · kein Abo" },
+      assemblySetup: { en: "~45 min · video guide", de: "~45 Min · Videoanleitung" },
+      warranty: { en: "2 yr + 24/7 support", de: "2 Jahre + 24/7-Support" },
     },
   },
   {
     id: "peloton bike",
-    brand: "Peloton",
-    model: "Bike",
-    slug: "Peloton",
-    rating: 4.0,
+    brand: "Wenoker",
+    model: "Exercise Bike Ergometer",
+    slug: "wenoker",
+    rating: 3.0,
     category: "advanced",
     badge: { en: "", de: "" },
     badgeColor: "bg-blue-500",
-    image: "/Model/Peloton bike model.webp",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Wenoker_model.png",
     price: "299.00",
     originalPrice: "349.00",
     features: {
-      display: { en: "24\" HD Pivoting Touchscreen", de: "24\" HD-Touchscreen schwenkbar" },
-      dimensions: { en: "~152 × 56 × 140 cm", de: "ca. 152 × 56 × 140 cm" },
-      foldedSize: { en: "n/a", de: "n/a" },
-      weight: { en: "136 kg (300 lbs)", de: "136 kg" },
-      flywheelMass: { en: "n/a", de: "n/a" },
-      resistance: { en: "Electromagnetic 24 digital levels", de: "Elektromagnetisch mit 24 digitalen Stufen" },
-      programs: { en: "n/a", de: "n/a" },
-      heartRate: { en: "Handlebar pulse Chest strap compatible", de: "Pulssensoren am Lenker + Brustgurt-kompatibel" },
-      appCompatible: { en: "Wi-Fi, BT, iFIT", de: "WLAN, Bluetooth, iFIT-App" },
-      backrest: { en: "No", de: "Nein" },
-      driveSystem: { en: "440 W", de: "440 Watt" },
-      deviceWeight: { en: "n/a", de: "n/a" },
+      display: { en: "LCD + Device Holder", de: "LCD + Geräte-Halterung" },
+      flywheelWeightSpec: { en: "Not stated", de: "Nicht angegeben" },
+      resistanceSystem: { en: "Stepless Magnetic", de: "Stufenlos magnetisch" },
+      noiseLevel: { en: "~30 dB", de: "~30 dB" },
+      weight: { en: "~159 kg", de: "~159 kg" },
+      appCompatible: { en: "Kinomap", de: "Kinomap" },
+      valueForMoney: { en: "Budget · no subscription", de: "Budget · kein Abo" },
+      assemblySetup: { en: "~20–30 min", de: "~20–30 Min" },
+      warranty: { en: "12 months", de: "12 Mon." },
     },
   },
   {
     id: "nordictrack",
-    brand: "Nordictrack",
-    model: "Bike",
-    slug: "Nordictrack",
-    rating: 3.4,
+    brand: "MERACH",
+    model: "Exercise Bike (S29 Series)",
+    slug: "merach",
+    rating: 3.1,
     category: "advanced",
     badge: { en: "", de: "" },
     badgeColor: "bg-purple-500",
-    image: "/Model/Nordictrack bike model.webp",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Merach_exercise_model.png",
     price: "449.00",
     originalPrice: "499.00",
     features: {
-      display: { en: "Built-in Controls App-based (no screen)", de: "App-basiert (kein integrierter Bildschirm)" },
-      dimensions: { en: "~105 × 52 × 141 cm", de: "ca. 105 × 52 × 141 cm" },
-      foldedSize: { en: "n/a", de: "n/a" },
-      weight: { en: "150 kg (330 lbs)", de: "150 kg" },
-      flywheelMass: { en: "n/a", de: "n/a" },
-      resistance: { en: "Electronic Shifting SHIMANO/SRAM/Campagnolo", de: "Elektronische Schaltung SHIMANO/SRAM/Campagnolo" },
-      programs: { en: "3 Programs", de: "3 Programme" },
-      heartRate: { en: "ANT+ HRM + Bluetooth + L/R power balance", de: "ANT+ HRM + Bluetooth + Links/Rechts-Leistungsbalance" },
-      appCompatible: { en: "BT 5.0 + ANT+ multi-device", de: "Bluetooth 5.0 + ANT+ Multi-Geräte-Kopplung" },
-      backrest: { en: "No", de: "Nein" },
-      driveSystem: { en: "2.5 HP", de: "2.5 PS" },
-      deviceWeight: { en: "n/a", de: "n/a" },
+      display: { en: "LED Monitor + Tablet Holder", de: "LED-Monitor + Tablet-Halterung" },
+      flywheelWeightSpec: { en: "Not stated", de: "Nicht angegeben" },
+      resistanceSystem: { en: "Magnetic, 0–100%", de: "Magnetisch, 0–100 %" },
+      noiseLevel: { en: "<25 dB", de: "<25 dB" },
+      weight: { en: "136 kg", de: "136 kg" },
+      appCompatible: { en: "MERACH app + FantomFite", de: "MERACH-App + FantomFite" },
+      valueForMoney: { en: "Budget · free app", de: "Budget · kostenlose App" },
+      assemblySetup: { en: "~30 min", de: "~30 Min" },
+      warranty: { en: "12 months", de: "12 Mon." },
     },
   },
   {
     id: "Wahoo bike",
-    brand: "Wahoo",
-    model: "Bike",
-    slug: "Wahoo",
-    rating: 3.9,
+    brand: "Toputure",
+    model: "Exercise Bike — Shock Absorption Ergometer",
+    slug: "Toputure",
+    rating: 3.1,
     category: "advanced",
     badge: { en: "", de: "" },
     badgeColor: "bg-orange-500",
-    image: "/Model/Wahoo bike model.jpg",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Toputure_model.png",
     price: "399.00",
     originalPrice: null,
     features: {
-      display: { en: "LED Display + Tablet Holder", de: "LED-Display + Tablet-Halterung" },
-      dimensions: { en: "~100 × 47 × 120 cm", de: "ca. 100 × 47 × 120 cm" },
-      foldedSize: { en: "120 kg (265 lbs)", de: "n/a" },
-      weight: { en: "120 kg (265 lbs)", de: "120 kg" },
-      flywheelMass: { en: "n/a", de: "n/a" },
-      resistance: { en: "Stepless Magnetic Resistance", de: "Stufenloser Magnetwiderstand" },
-      programs: { en: "n/a", de: "n/a" },
-      heartRate: { en: "Handlebar pulse sensors", de: "Pulssensoren am Lenker" },
-      appCompatible: { en: "Bluetooth + basic app", de: "Bluetooth + Basis-App-Unterstützung" },
-      backrest: { en: "No", de: "Nein" },
-      driveSystem: { en: "2.5 HP", de: "2.5 PS" },
-      deviceWeight: { en: "n/a", de: "n/a" },
+      display: { en: "LCD + Tablet Holder", de: "LCD + Tablet-Halterung" },
+      flywheelWeightSpec: { en: "15 kg", de: "15 kg" },
+      resistanceSystem: { en: "Magnetic 0–100% + Brake", de: "Magnetisch 0–100 % + Bremse" },
+      noiseLevel: { en: "<25 dB", de: "<25 dB" },
+      weight: { en: "150–160 kg", de: "150–160 kg" },
+      appCompatible: { en: "FitShow / Zwift / Kinomap", de: "FitShow / Zwift / Kinomap" },
+      valueForMoney: { en: "Budget · no subscription", de: "Budget · kein Abo" },
+      assemblySetup: { en: "~20 min", de: "~20 Min" },
+      warranty: { en: "24 mo + lifetime", de: "24 Mon. + lebenslang" },
     },
   },
   {
     id: "Garmin Bike",
-    brand: "Garmin",
-    model: "Bike",
-    slug: "Garmin",
-    rating: 2.9,
+    brand: "DMASUN",
+    model: "Quiet Ergometer Home Trainer",
+    slug: "dmasun",
+    rating: 2.8,
     category: "advanced",
     badge: { en: "", de: "" },
     badgeColor: "bg-teal-500",
-    image: "/Model/Garmin bike model.webp",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Dmasun_model.png",
     price: "379.00",
     originalPrice: "429.00",
     features: {
-      display: { en: "4.5\" Display + USB Chargers", de: "4,5\"-Display + USB-Ladeanschlüsse" },
-      dimensions: { en: "~110 × 53 × 140 cm", de: "ca. 110 × 53 × 140 cm" },
-      foldedSize: { en: "n/a", de: "n/a" },
-      weight: { en: "136 kg (300 lbs)", de: "136 kg" },
-      flywheelMass: { en: "n/a", de: "n/a" },
-      resistance: { en: "Virtual Shifting Programmable gears", de: "Virtuelle Schaltung mit programmierbaren Gängen" },
-      programs: { en: "n/a", de: "n/a" },
-      heartRate: { en: "ANT+ HRM support L/R power balance", de: "ANT+ HRM-Unterstützung + Links/Rechts-Leistungsbalance" },
-      appCompatible: { en: "BT Smart + ANT+ FE-C + Zwift", de: "Bluetooth Smart, ANT+ FE-C, Zwift" },
-      backrest: { en: "No", de: "Nein" },
-      driveSystem: { en: "2.5 HP", de: "2.5 HP" },
-      deviceWeight: { en: "n/a", de: "n/a" },
+      display: { en: "LCD + Tablet Holder", de: "LCD + Tablet-Halterung" },
+      flywheelWeightSpec: { en: "15 kg", de: "15 kg" },
+      resistanceSystem: { en: "Magnetic, 100 Levels", de: "Magnetisch, 100 Stufen" },
+      noiseLevel: { en: "<20 dB", de: "<20 dB" },
+      weight: { en: "160 kg", de: "160 kg" },
+      appCompatible: { en: "None", de: "Keine" },
+      valueForMoney: { en: "Budget · no subscription", de: "Budget · kein Abo" },
+      assemblySetup: { en: "~20–30 min", de: "~20–30 Min" },
+      warranty: { en: "36 months", de: "36 Mon." },
     },
   },
   {
     id: "sportstech X150",
     brand: "Sportstech",
     model: "X150",
-    slug: "Sportstech",
-    rating: 4.9,
+    slug: "sportstechX150",
+    rating: 4.7,
     category: "both",
-    badge: { en: "Test Winner 2025", de: "Testsieger 2025" },
+    badge: { en: "Test Winner 2026", de: "Testsieger 2026" },
     badgeColor: "bg-green-500",
-    image: "/Model/Sportstech X150 model.webp",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Sportstech+X150+model.png",
     price: "599.00",
     originalPrice: null,
     features: {
-      display: { en: "3.5\" LCD Tablet", de: "3,5\" LCD + Tablet-Halterung" },
-      dimensions: { en: "104.5×53.5×112 mm", de: "104,5 × 53,5 × 112" },
-      foldedSize: { en: "55 x 55 cm", de: "55 x 55 cm" },
+      type: { en: "3-in-1 Foldable (Upright / Recumbent / Power Ropes)", de: "3-in-1 faltbar (Upright / Liege / Power-Ropes)" },
+      foldedSize: { en: "55 × 55 cm folded", de: "55 × 55 cm gefaltet" },
+      resistance: { en: "8-Level Manual Magnetic", de: "8-stufig manuell magnetisch" },
+      flywheelMass: { en: "4 kg", de: "4 kg" },
       weight: { en: "120 kg", de: "120 kg" },
-      flywheelMass: { en: "4 Kg", de: "4 kg" },
-      resistance: { en: "8 magnetic", de: "8 Magnetstufen" },
-      programs: { en: "3-in-1 + App", de: "3-in-1 + App" },
-      heartRate: { en: "Hand sensors", de: "Handsensoren" },
-      appCompatible: { en: "Zwift/Kinomap", de: "Zwift / Kinomap" },
-      backrest: { en: "Recumbent mode", de: "Liegeergometer-Modus" },
-      driveSystem: { en: "Belt drive", de: "Riemenantrieb" },
-      deviceWeight: { en: "~19 kg", de: "ca. 19 kg" },
+      display: { en: "3.5″ LCD — time, speed, distance, calories, pulse", de: "3,5″ LCD — Zeit, Geschwindigkeit, Distanz, Kalorien, Puls" },
+      calorieTracking: { en: "Real-time + App", de: "Echtzeit + App" },
+      bluetoothSpec: { en: "Yes", de: "Ja" },
+      liveStreaming: { en: "Sportstech Live, Kinomap, Zwift", de: "Sportstech Live, Kinomap, Zwift" },
     },
   },
   {
     id: "Ultrasport",
-    brand: "Ultrasport",
-    model: "Bike",
-    slug: "Ultrasport",
-    rating: 3.5,
+    brand: "Tretmann",
+    model: "Home Trainer Bicycle Folding",
+    slug: "Tretmann",
+    rating: 3.2,
     category: "amateur",
     // badge: { en: "Test Winner 2025", de: "Testsieger 2025" },
     badgeColor: "bg-green-500",
-    image: "/Model/ultrasport bike model.jpg",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Tretmann_model.png",
     price: "599.00",
     originalPrice: null,
     features: {
-      display: { en: "LCD Console", de: "LCD-Konsole" },
-      dimensions: { en: "80×45×121", de: "80 × 45 × 121" },
-      foldedSize: { en: "30×40×142 cm", de: "30 × 40 × 142 cm" },
-      weight: { en: "100 kg", de: "100 kg" },
-      flywheelMass: { en: "1.5 kg", de: "1,5 kg" },
-      resistance: { en: "8 magnetic", de: "8 Magnetstufen" },
-      programs: { en: "Manual only", de: "Manuell" },
-      heartRate: { en: "Hand sensors", de: "Handsensoren" },
-      appCompatible: { en: "No", de: "Nein" },
-      backrest: { en: "Included", de: "Inklusive" },
-      driveSystem: { en: "Belt drive", de: "Riemenantrieb" },
-      deviceWeight: { en: "~12 kg", de: "ca. 12 kg" },
+      type: { en: "Foldable Upright X-Bike", de: "Faltbares Upright-X-Bike" },
+      foldedSize: { en: "Foldable (Quick-Up)", de: "Faltbar (Quick-Up)" },
+      resistance: { en: "16-Level Manual Magnetic", de: "16-stufig manuell magnetisch" },
+      flywheelMass: { en: "2.5 kg", de: "2,5 kg" },
+      weight: { en: "150 kg", de: "150 kg" },
+      display: { en: "LCD — time, speed, distance, calories, pulse", de: "LCD — Zeit, Geschwindigkeit, Distanz, Kalorien, Puls" },
+      calorieTracking: { en: "Display only", de: "Nur Anzeige" },
+      bluetoothSpec: { en: "No", de: "Nein" },
+      liveStreaming: { en: "None", de: "Keine" },
     },
   },
   {
     id: "Sportplus",
-    brand: "Sportplus",
-    model: "Bike",
-    slug: "SportPlus",
-    rating: 3.4,
+    brand: "MERACH",
+    model: "4-in-1 Exercise Bike",
+    slug: "merach4in1",
+    rating: 2.9,
     category: "amateur",
     // badge: { en: "Test Winner 2025", de: "Testsieger 2025" },
     badgeColor: "bg-green-500",
-    image: "/Model/Sportplus bike model.webp",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Merach_model.png",
     price: "599.00",
     originalPrice: null,
     features: {
-      display: { en: "5.5\" Backlit LCD", de: "5,5\" LCD mit Hintergrundbeleuchtung" },
-      dimensions: { en: "102×51×140", de: "102 × 51 × 140" },
-      foldedSize: { en: "Not foldable", de: "Nicht klappbar" },
-      weight: { en: "150 kg", de: "150 kg" },
-      flywheelMass: { en: "10 kg", de: "10 kg" },
-      resistance: { en: "24 computer", de: "24 computergesteuerte Stufen" },
-      programs: { en: "24 + 18 via App", de: "24 + 18 per App" },
-      heartRate: { en: "Hand sensors", de: "Handsensoren" },
-      appCompatible: { en: "Kinomap/BT", de: "Kinomap / BT" },
-      backrest: { en: "No", de: "Nein" },
-      driveSystem: { en: "Belt drive", de: "2.5 HP" },
-      deviceWeight: { en: "~37 kg", de: "ca. 37 kg" },
+      type: { en: "4-in-1 Foldable (Upright / Recumbent / Arm+Back Bands)", de: "4-in-1 faltbar (Upright / Liege / Arm+Rücken-Bänder)" },
+      foldedSize: { en: "Foldable, compact", de: "Faltbar, kompakt" },
+      resistance: { en: "16-Level Manual Magnetic", de: "16-stufig manuell magnetisch" },
+      flywheelMass: { en: "Light (not specified)", de: "Leicht (nicht angegeben)" },
+      weight: { en: "136 kg", de: "136 kg" },
+      display: { en: "LCD + Tablet Holder — time, speed, distance, calories, pulse", de: "LCD + Tablet-Halterung — Zeit, Geschwindigkeit, Distanz, Kalorien, Puls" },
+      calorieTracking: { en: "Display + App", de: "Anzeige + App" },
+      bluetoothSpec: { en: "Yes", de: "Ja" },
+      liveStreaming: { en: "MERACH app + FantomFite", de: "MERACH-App + FantomFite" },
     },
   },
   {
     id: "DOMYOS",
-    brand: "DOMYOS",
-    model: "Bike",
-    slug: "DOMYOS",
-    rating: 3.8,
+    brand: "Toputure",
+    model: "Exercise Bike Ergometer",
+    slug: "toputureErgometer",
+    rating: 2.6,
     category: "amateur",
     // badge: { en: "Test Winner 2025", de: "Testsieger 2025" },
     badgeColor: "bg-green-500",
-    image: "/Model/essential bike model.jpg",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Toputure_model.png",
     price: "599.00",
     originalPrice: null,
     features: {
-      display: { en: "4-function LCD", de: "4-Funktionen-LCD" },
-      dimensions: { en: "87×48×121", de: "87 × 48 × 121" },
-      foldedSize: { en: "Not foldable", de: "Nicht klappbar" },
-      weight: { en: "110 kg", de: "110 kg" },
-      flywheelMass: { en: "3 kg", de: "3 kg" },
-      resistance: { en: "7 manual", de: "7 manuelle Stufen" },
-      programs: { en: "None", de: "Keine" },
-      heartRate: { en: "No", de: "Nein" },
-      appCompatible: { en: "No", de: "Nein" },
-      backrest: { en: "No", de: "Nein" },
-      driveSystem: { en: "Belt drive", de: "Riemenantrieb" },
-      deviceWeight: { en: "20 kg", de: "ca. 20 kg" },
+      type: { en: "Fixed Indoor Spin Bike", de: "Festes Indoor-Spinning-Bike" },
+      foldedSize: { en: "Not foldable", de: "Nicht faltbar" },
+      resistance: { en: "Electromagnetic, Stepless 0–100%", de: "Elektromagnetisch, stufenlos 0–100 %" },
+      flywheelMass: { en: "15 kg", de: "15 kg" },
+      weight: { en: "150 kg", de: "150 kg" },
+      display: { en: "LCD / Touch-LED + Tablet Holder — time, speed, distance, calories, pulse", de: "LCD / Touch-LED + Tablet-Halterung — Zeit, Geschwindigkeit, Distanz, Kalorien, Puls" },
+      calorieTracking: { en: "Display + App", de: "Anzeige + App" },
+      bluetoothSpec: { en: "Yes", de: "Ja" },
+      liveStreaming: { en: "Zwift, Kinomap, Z-Sport, FitShow", de: "Zwift, Kinomap, Z-Sport, FitShow" },
     },
   },
   {
     id: "AsVIVA",
-    brand: "AsVIVA",
-    model: "Bike",
-    slug: "AsVIVA",
-    rating: 3.7,
+    brand: "VANNECT",
+    model: "Folding Exercise Bike",
+    slug: "vannect",
+    rating: 3.0,
     category: "amateur",
     // badge: { en: "Test Winner 2025", de: "Testsieger 2025" },
     badgeColor: "bg-green-500",
-    image: "/Model/AsVIVA bike model.webp",
+    image: "https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/model/Vannect_model.png",
     price: "599.00",
     originalPrice: null,
     features: {
-      display: { en: "Backlit LCD + App", de: "Hintergrundbeleuchtetes LCD + App" },
-      dimensions: { en: "118×54×139", de: "118 × 54 × 139" },
-      foldedSize: { en: "Not foldable", de: "Nicht klappbar" },
+      type: { en: "Foldable X-Bike", de: "Faltbares X-Bike" },
+      foldedSize: { en: "Foldable, ~24 cm folded width", de: "Faltbar, ~24 cm gefaltete Breite" },
+      resistance: { en: "16-Level Manual Magnetic", de: "16-stufig manuell magnetisch" },
+      flywheelMass: { en: "3 kg", de: "3 kg" },
       weight: { en: "150 kg", de: "150 kg" },
-      flywheelMass: { en: "15 kg", de: "15 kg" },
-      resistance: { en: "16 computer", de: "16 computergesteuerte Stufen" },
-      programs: { en: "12 preset", de: "12 vorprogrammierte Stufen" },
-      heartRate: { en: "+ Chest strap", de: "+ Brustgurt" },
-      appCompatible: { en: "Kinomap/BT", de: "Kinomap / Bluetooth" },
-      backrest: { en: "No", de: "Nein" },
-      driveSystem: { en: "Belt drive", de: "Riemenantrieb" },
-      deviceWeight: { en: "38 kg", de: "ca. 38 kg" },
+      display: { en: "LCD — time, speed, distance, calories, pulse", de: "LCD — Zeit, Geschwindigkeit, Distanz, Kalorien, Puls" },
+      calorieTracking: { en: "Display only", de: "Nur Anzeige" },
+      bluetoothSpec: { en: "No", de: "Nein" },
+      liveStreaming: { en: "None", de: "Keine" },
     },
   },
 ];
 
 const categoryDefinitions = {
   amateur: {
-    name: { en: "Amateur Exercise Bikes", de: "Amateur-Exercise Bikes" },
+    name: { en: "X Bikes", de: "X Bikes" },
     ids: ["sportstech X150", "Ultrasport", "Sportplus", "DOMYOS", "AsVIVA"],
   },
   advanced: {
-    name: { en: "Advanced Exercise Bikes", de: "Advanced Exercise Bikes" },
+    name: { en: "Speed Bikes", de: "Speed Bikes" },
     ids: ["sportstech SX175", "peloton bike", "nordictrack", "Wahoo bike", "Garmin Bike"],
   },
 };
 
-const featureRows = [
+const advancedFeatureRows = [
   { label: { en: "Display", de: "Display" }, key: "display" },
-  { label: { en: "Dimensions (cm)", de: "Abmessungen (cm)" }, key: "dimensions" },
-  { label: { en: "Max User Weight", de: "Max. Benutzergewicht" }, key: "weight" },
-  { label: { en: "Resistance Levels", de: "Widerstandsstufen" }, key: "resistance" },
-  { label: { en: "Pulse Measurement", de: "Pulsmessung" }, key: "heartRate" },
-  { label: { en: "App Compatible", de: "App-kompatibel" }, key: "appCompatible" },
+  { label: { en: "Flywheel", de: "Schwungrad" }, key: "flywheelWeightSpec" },
+  { label: { en: "Resistance", de: "Widerstand" }, key: "resistanceSystem" },
+  { label: { en: "Noise", de: "Geräusch" }, key: "noiseLevel" },
+  { label: { en: "Max Weight", de: "Max. Gewicht" }, key: "weight" },
+  { label: { en: "App", de: "App" }, key: "appCompatible" },
+  { label: { en: "Value", de: "Preis-Leistung" }, key: "valueForMoney" },
+  { label: { en: "Assembly", de: "Montage" }, key: "assemblySetup" },
+  { label: { en: "Warranty", de: "Garantie" }, key: "warranty" },
+];
+
+const amateurFeatureRows = [
+  { label: { en: "Type", de: "Type" }, key: "type" },
+  { label: { en: "Foldable / Footprint", de: "Faltbar / Standfläche" }, key: "foldedSize" },
+  { label: { en: "Resistance System", de: "Widerstandssystem" }, key: "resistance" },
+  { label: { en: "Flywheel Mass", de: "Schwungradmasse" }, key: "flywheelMass" },
+  { label: { en: "Max User Weight", de: "Max. Nutzergewicht" }, key: "weight" },
+  { label: { en: "Display & Metrics", de: "Display & Metriken" }, key: "display" },
+  { label: { en: "Calorie Tracking", de: "Kalorienerfassung" }, key: "calorieTracking" },
+  { label: { en: "Bluetooth", de: "Bluetooth" }, key: "bluetoothSpec" },
+  { label: { en: "Live-Streaming Apps", de: "Live-Streaming-Apps" }, key: "liveStreaming" },
 ];
 
 // ── MOBILE CARD ──────────────────────────────────────────────────────────────
@@ -313,21 +298,21 @@ function MobileCard({ brand, locale, isWinner, readReviewLabel, basePath, featur
           : "border-gray-200"
       }`}
     >
-      {/* Badge — absolute top-left, exactly like desktop */}
+      {/* Badge - absolute top-left, exactly like desktop */}
       {hasBadge && (
         <div className="absolute top-2 left-2 bg-green-600 text-white text-[11px] px-3 py-1 rounded-full font-semibold tracking-wide z-10 whitespace-nowrap">
           {brand.badge[locale]}
         </div>
       )}
 
-      {/* Award icon — absolute top-right, exactly like desktop */}
+      {/* Award icon - absolute top-right, exactly like desktop */}
       {isWinner && (
         <div className="absolute -top-2 -right-2 bg-green-600 text-white p-1 rounded-full z-10">
           <Award className="w-4 h-4" />
         </div>
       )}
 
-      {/* Product image — pt-10 gives space so badge doesn't overlap image */}
+      {/* Product image - pt-10 gives space so badge doesn't overlap image */}
       <div className="w-full flex items-center justify-center bg-gray-50 pt-10 pb-4 px-6 rounded-t-2xl">
         <img
           src={brand.image}
@@ -370,7 +355,7 @@ function MobileCard({ brand, locale, isWinner, readReviewLabel, basePath, featur
       {/* CTA */}
       <div className="px-4 py-4">
         <Link
-          href={`${basePath}/brands/${brand.slug}`}
+          href={`${basePath}/reviews/${brand.slug}`}
           className="w-full block text-center py-3 rounded-xl font-bold text-sm bg-primary-600 text-white hover:bg-primary-700 transition-colors"
         >
           {readReviewLabel}
@@ -410,28 +395,30 @@ function ReviewsContent() {
 
   const getBasePath = () => (locale === "de" ? "/de" : "");
 
+  const activeFeatureRows = category === "amateur" ? amateurFeatureRows : advancedFeatureRows;
+
   const pageText = {
-    title: { en: "Exercise Bike Comparison", de: "Erweiterter Heimtrainer-Vergleich" },
+    title: { en: "Advanced Exercise Bike Comparison", de: "Erweiterter Heimtrainer-Vergleich" },
     subtitle: {
       en: "Compare the world's finest smart exercise bikes, tested by certified fitness professionals across power accuracy, ride realism, connectivity, and value.",
-      de: "Vergleichen Sie die weltweit besten smarten Heimtrainer, getestet von zertifizierten Fitness-Experten.",
+      de: "Vergleichen Sie die weltweit besten smarten Heimtrainer, getestet von zertifizierten Fitness-Experten hinsichtlich Leistungsgenauigkeit, realistischer Fahrdynamik, Konnektivität und Preis-Leistungs-Verhältnis.",
     },
     model: { en: "Model", de: "Model" },
     readReview: { en: "Read Review", de: "Test lesen" },
     recommendation:
       category === "amateur"
         ? {
-            title: { en: "Our Recommendation: Sportstech X150 Ergometer - Winner", de: "Unsere Empfehlung: Sportstech X150 Ergometer — Sieger 2026" },
+            title: { en: "Our Recommendation: Sportstech X150 Ergometer - Winner", de: "Unsere Empfehlung: Sportstech X150 Ergometer — Testsieger" },
             text: {
-              en: "The Sportstech X150 stands out as the best all-round amateur exercise bike of 2025. Its unique 3-in-1 design combined with Zwift & Kinomap app compatibility, a foldable frame and integrated tablet holder make it the most versatile package in its class.",
-              de: "Das Sportstech X150 überzeugt als bester Allround-Heimtrainer für Hobby- und Einsteiger-Nutzer im Jahr 2025.",
+              en: "The Sportstech X150 stands out as the best all-around amateur exercise bike of 2026. Its unique 3-in-1 design — upright bike, recumbent position, and power ropes — combined with Zwift & Kinomap app compatibility, a foldable frame (55×55 cm), and integrated tablet holder make it the most versatile and complete package in its class.",
+              de: "Das Sportstech X150 hebt sich als bester Allround-Heimtrainer für Einsteiger im Jahr 2026 hervor. Sein einzigartiges 3-in-1-Design, Upright-Bike, Liegeposition und Power-Ropes, kombiniert mit Zwift- & Kinomap-App-Kompatibilität, einem faltbaren Rahmen (55 × 55 cm) und einer integrierten Tablet-Halterung macht es zum vielseitigsten und vollständigsten Gesamtpaket seiner Klasse.",
             },
           }
         : {
             title: { en: "Our Recommendation: Sportstech SX175 — Winner", de: "Unsere Empfehlung: Sportstech SX175 — Testsieger" },
             text: {
-              en: "The Sportstech SX175 stands out as the best value proposition in the advanced exercise bike category. With stepless magnetic resistance, built-in pulse measurement, and an LED display, all at just €299, it delivers everything most home users need without a mandatory subscription.",
-              de: "Das Sportstech SX175 bietet das beste Preis-Leistungs-Verhältnis im Premium-Heimtrainer-Segment.",
+              en: "The Sportstech SX175 stands out as the best value proposition in the advanced exercise bike category. With stepless magnetic resistance, built-in pulse measurement, a smartphone/tablet holder, and an LED display, all at just €299, it delivers everything most home users need without a mandatory subscription. Independently tested and rated for daily training, it is the top pick for anyone seeking performance and simplicity without overspending.",
+              de: "Das Sportstech SX175 hebt sich als bestes Preis-Leistungs-Angebot in der Kategorie der erweiterten Heimtrainer hervor. Mit stufenlosem Magnetwiderstand, integrierter Pulsmessung, einer Smartphone-/Tablet-Halterung und einem LED-Display, und das alles für nur 299 €, liefert es alles, was die meisten Heimnutzer benötigen, ohne verpflichtendes Abonnement. Unabhängig getestet und für tägliches Training bewertet, ist es die Top-Wahl für jeden, der Leistung und Einfachheit sucht, ohne zu viel auszugeben.",
             },
           },
   };
@@ -505,7 +492,7 @@ function ReviewsContent() {
                   isWinner={isWinner(brand.id)}
                   readReviewLabel={pageText.readReview[locale]}
                   basePath={getBasePath()}
-                  featureRowsData={featureRows}
+                  featureRowsData={activeFeatureRows}
                 />
               ))}
 
@@ -524,7 +511,7 @@ function ReviewsContent() {
             <div className="hidden md:block bg-white rounded-2xl shadow-card overflow-hidden border border-gray-100">
               <div className="w-full relative">
                 <div className="w-full overflow-x-auto" ref={tableRef}>
-                  <table className="border-collapse">
+                  <table className="border-collapse w-full">
                     <thead>
                       <tr className="bg-gray-50">
                         <th className="sticky left-0 z-30 bg-gray-50 border-r border-gray-200 w-[260px] p-3 text-center font-semibold text-gray-700">
@@ -557,12 +544,12 @@ function ReviewsContent() {
                                     className="max-w-full max-h-full object-contain"
                                   />
                                 </div>
-                                <h3 className="font-bold text-base mb-3 text-gray-900 leading-tight h-[70px]">
+                                <h2 className="font-bold text-base mb-3 text-gray-900 leading-tight h-[70px]">
                                   {brand.brand} {brand.model}
-                                </h3>
+                                </h2>
                                 <div className="mb-3">{renderStars(brand.rating)}</div>
                                 <Link
-                                  href={`${getBasePath()}/brands/${brand.slug}`}
+                                  href={`${getBasePath()}/Brands/${brand.slug}`}
                                   className="inline-block w-full text-center py-2 px-3 rounded-xl font-semibold text-sm transition-colors bg-primary-600 text-white hover:bg-primary-700"
                                 >
                                   {pageText.readReview[locale]}
@@ -574,7 +561,7 @@ function ReviewsContent() {
                       </tr>
                     </thead>
                     <tbody>
-                      {featureRows.map((feature, index) => (
+                      {activeFeatureRows.map((feature, index) => (
                         <tr
                           key={feature.key}
                           className={`${index % 2 === 0 ? "bg-white" : "bg-gray-50"} border-t border-gray-100`}

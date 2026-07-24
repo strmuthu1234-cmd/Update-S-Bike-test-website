@@ -25,14 +25,14 @@ export default function ProductDetails({ brand }) {
             />
           </div>
 
-          {/* Thumbnails — horizontal scroll row */}
-          <div className="flex flex-row gap-2 overflow-x-auto pb-1 scrollbar-hide">
+          {/* Thumbnails - horizontal scroll row */}
+          <div className="flex flex-row gap-2 overflow-x-auto pb-1">
             {images.map((img, idx) => (
               <button
                 key={idx}
                 onClick={() => setSelectedImage(img)}
                 className={`w-14 h-14 sm:w-16 sm:h-16 p-1 border-2 rounded-xl bg-white shadow-sm hover:border-primary-400 transition-all duration-200 flex-shrink-0 ${
-                  selectedImage === img ? "border-primary-600 shadow-emerald-sm" : "border-gray-200"
+                  selectedImage === img ? "border-primary-600" : "border-gray-200"
                 }`}
               >
                 <img
@@ -70,7 +70,7 @@ export default function ProductDetails({ brand }) {
               >
                 <img
                   src={img}
-                  alt={`Thumbnail ${idx + 1}`}
+                  alt={`Exercise Bikes Test  ${idx + 1}`}
                   className="object-cover w-full h-full rounded-lg"
                 />
               </button>

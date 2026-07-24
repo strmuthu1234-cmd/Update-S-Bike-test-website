@@ -39,13 +39,13 @@ export default function ConclusionEvaluation({ brand }) {
         )}
 
         {data.cards && data.cards.length > 0 && (
-          <div className="flex flex-col md:flex-row items-stretch justify-center gap-4 w-full my-8">
+          <div className="flex flex-col sm:flex-row items-stretch justify-center gap-4 w-full my-8">
             {data.cards.map((card, idx) => (
               <div
                 key={idx}
-                className="bg-primary-50 border border-primary-100 hover:border-primary-400 hover:-translate-y-0.5 p-6 md:p-8 rounded-2xl flex-1 flex items-center justify-center text-center shadow-sm transition-all duration-300"
+                className="bg-primary-50 border border-primary-100 hover:border-primary-400 hover:-translate-y-0.5 p-5 sm:p-6 md:p-8 rounded-2xl flex-1 flex items-center justify-center text-center shadow-sm transition-all duration-300"
               >
-                <span className="text-gray-900 font-semibold text-base md:text-lg leading-snug">{card}</span>
+                <span className="text-gray-900 font-semibold text-sm sm:text-base md:text-lg leading-snug">{card}</span>
               </div>
             ))}
           </div>

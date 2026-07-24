@@ -57,7 +57,7 @@ export default function ExpertOverview() {
         </div>
 
         {/* Attribution */}
-        <p className="text-center text-sm text-gray-400 mt-8">— Certified Fitness & Equipment Expert</p>
+        <p className="text-center text-sm text-gray-400 mt-8">- Certified Fitness & Equipment Expert</p>
       </div>
     </section>
   );

@@ -7,11 +7,11 @@ import FAQ from '@/components/guide/FAQ';
 
 export async function generateMetadata() {
   return {
-    title: 'Exercise Bike Buying Guide 2025 - Expert Tips & Advice',
-    description: 'Complete exercise bike buying guide with expert tips on motor power, belt size, incline settings, and more. Make the right choice for your fitness goals.',
+    title: 'How to Choose an Exercise Bike: 2026 Buying Guide',
+    description: 'What should you look for in an exercise bike? Certified trainers explain resistance, flywheel, comfort and smart features, with picks from 40+ tested bikes.',
     keywords: 'exercise bike buying guide, exercise bike features, motor power, belt size, incline settings, home exercise bike advice',
     icons: {
-      icon: '/logo/Exercise Bikes Test Fav 1.png'
+      icon: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise+Bikes+Test+Fav+1.png'
         },
   };
 }

@@ -5,7 +5,7 @@ const GERMAN_GRADE_SCALE = [
     maxPercent: 100,
     labels: { en: "very good", de: "sehr gut" },
     note: "1.2",
-    noteRange: "1-1.5",
+    noteRange: "1.0-1.5",
     badgeClass: "bg-green-100 text-green-800 border border-green-300",
     badgeStyle: { backgroundColor: "#dcfce7", color: "#166534", borderColor: "#86efac" },
   },
@@ -85,6 +85,26 @@ function normalizeFivePointScore(value) {
   return 0;
 }
 
+// NEW: parses "4.6-5.5" → { noteMin: 4.6, noteMax: 5.5 }
+function parseNoteRange(noteRange) {
+  const [min, max] = noteRange.split("-").map(Number);
+  return { noteMin: min, noteMax: max };
+}
+
+// NEW: interpolates exact note within the band
+function interpolateNote(percent, grade) {
+  const { minPercent, maxPercent, noteRange } = grade;
+  const { noteMin, noteMax } = parseNoteRange(noteRange);
+
+  if (maxPercent === minPercent) return noteMin;
+
+  // Higher percent → lower (better) note, so ratio is inverted
+  const ratio = (percent - minPercent) / (maxPercent - minPercent);
+  const interpolated = noteMax - ratio * (noteMax - noteMin);
+
+  return parseFloat(interpolated.toFixed(1));
+}
+
 export function getGermanGrade(score, locale = "en") {
   const normalizedScore = normalizeFivePointScore(score);
   const percent = Number(((normalizedScore / 5) * 100).toFixed(1));
@@ -98,6 +118,7 @@ export function getGermanGrade(score, locale = "en") {
     label: resolveLabel(grade.labels, locale),
     score: normalizedScore,
     percent,
+    note: String(interpolateNote(percent, grade)), // overrides fixed note
   };
 }
 

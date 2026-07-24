@@ -20,13 +20,13 @@ export default function HeroSection() {
       <div
         className="absolute inset-0 bg-no-repeat"
         style={{
-          backgroundImage: `url('/banner/Gemini_Generated_Image_2lon0v2lon0v2lon.jpg')`,
+          backgroundImage: `url('https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Home-banner.jpg')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center 40%',
         }}
       />
 
-      {/* Dark overlay — keeps text readable while showing the image */}
+      {/* Dark overlay - keeps text readable while showing the image */}
       <div className="absolute inset-0 bg-black/72" />
 
       {/* Subtle vignette at edges */}

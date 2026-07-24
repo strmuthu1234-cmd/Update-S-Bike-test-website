@@ -102,7 +102,7 @@
       },
       "buyNow": "View Product"
     },
-    
+   
       "customerReviews": {
         "title": "User Reviews",
         "reviews": [
@@ -124,7 +124,7 @@
         ]
       }
     },
-
+ 
   "guide": {
     "title": "The Ultimate Exercise Bike Buying Guide - 2026",
     "introduction": "Discover the best exercise bikes of 2026. Our certified fitness experts tested 40+ upright, recumbent, spin, and smart bikes. Get unbiased scores, side-by-side comparisons, and the exact buying criteria used by professional trainers.",
@@ -154,7 +154,7 @@
         "title": "Console, Connectivity & Smart Features",
         "description": "Entry-level models offer basic LED displays showing speed, time, calories, and heart rate. Mid-range bikes add Bluetooth for third-party app sync (Zwift, Apple Fitness+, Kinomap). Premium smart bikes feature 15–24-inch HD touchscreens with on-demand class libraries. Evaluate whether a subscription is required to access key features before purchasing."
       }
-
+ 
     },
     "useCase": {
       "title": "Best Exercise Bike for Your Specific Needs: Expert Quick Picks",
@@ -226,7 +226,8 @@
     "whatWeDontLike": "What We Don't Like",
     "finalVerdict": "Final Verdict",
     "userFeedback": "User Feedback",
-    "buyNow": "View Product"
+    "buyNow": "View Product",
+    "buyOnAmazon": "View on Amazon"
   },
   "common": {
     "loading": "Loading...",
@@ -235,3 +236,4 @@
     "rating": "Rating"
   }
 }
+ 

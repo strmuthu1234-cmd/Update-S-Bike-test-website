@@ -6,34 +6,34 @@ import { usePathname, useSearchParams, useRouter } from 'next/navigation';
 
 const brandCategories = [
   {
-    name: 'Amateur Exercise Bikes',
-    nameDE: 'Amateur-Exercise Bikes',
+    name: 'XBike',
+    nameDE: 'XBike',
     slug: 'amateur',
     brands: [
-      { name: 'Sportstech X150', slug: 'Sportstech' },
-      { name: 'Ultrasport', slug: 'Ultrasport' },
-      { name: 'SportPlus', slug: 'SportPlus' },
-      { name: 'DOMYOS', slug: 'DOMYOS' },
-      { name: 'AsVIVA', slug: 'AsVIVA' },
+      { name: 'Sportstech X150', slug: 'sportstechX150' },
+      { name: 'Tretmann', slug: 'Tretmann' },
+      { name: 'VANNECT', slug: 'vannect' },
+      { name: 'MERACH 4-in-1 ', slug: 'merach4in1' },
+      { name: 'Toputure 5-in-1', slug: 'toputureErgometer' },
     ]
   },
   {
-    name: 'Advanced Exercise Bikes',
-    nameDE: 'Advanced-Exercise Bikes',
+    name: 'SpeedBike',
+    nameDE: 'SpeedBike',
     slug: 'advanced',
     brands: [
-      { name: 'Sportstech SX175', slug: 'SportstechSX175' },
-      { name: 'Peloton', slug: 'Peloton' },
-      { name: 'Nordictrack', slug: 'Nordictrack' },
-      { name: 'Wahoo', slug: 'Wahoo' },
-      { name: 'Garmin', slug: 'Garmin' },
+      { name: 'Sportstech SX175', slug: 'sportstechSX175 ' },
+      { name: 'Wenoker ', slug: 'wenoker' },
+      { name: 'Toputure', slug: 'Toputure' },
+      { name: 'MERACH ', slug: 'merach' },
+      { name: 'DMASUN', slug: 'dmasun' },
     ]
   }
 ];
 
 const reviewCategories = [
-  { name: 'Amateur Exercise Bikes', nameDE: 'Amateur-Exercise Bikes', slug: 'amateur' },
-  { name: 'Advanced Exercise Bikes', nameDE: 'Advanced Exercise Bikes', slug: 'advanced' }
+  { name: 'X-Bike', nameDE: 'X-Bike', slug: 'amateur' },
+  { name: 'Speed Bike', nameDE: 'Speed Bike', slug: 'advanced' }
 ];
 
 export default function Header() {
@@ -108,16 +108,16 @@ export default function Header() {
           : 'bg-white border-b border-neutral-200'
       }`}
     >
-      <nav className="max-w-full mx-auto px-6 lg:px-8">
+      <nav className="max-w-full mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-[72px]">
 
           {/* Logo */}
           <Link href={`${getBasePath()}/`} className="flex items-center flex-shrink-0">
             <img
-              src="/logo/Exercise Bikes Test  logo svg - balck1.png"
+              src="https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise-Bikes_Test_logo-+black.png"
               className="h-10 w-auto md:h-14 lg:h-14 object-contain"
-              style={{ filter: 'brightness(0)' }}
-              alt="WalkingPad Reviews"
+              // style={{ filter: 'brightness(0)' }}
+              alt="Exercise Bikes Test Logo"
             />
           </Link>
 
@@ -186,7 +186,7 @@ export default function Header() {
                           {cat.brands.map((brand) => (
                             <Link
                               key={brand.slug}
-                              href={`${getBasePath()}/brands/${brand.slug}`}
+                              href={`${getBasePath()}/brand/${brand.slug}`}
                               className="block px-5 py-3 text-xs font-semibold tracking-widest uppercase text-neutral-500 hover:text-neutral-900 hover:bg-neutral-50 transition-colors border-b border-neutral-100 last:border-0"
                             >
                               {brand.name}
@@ -289,7 +289,7 @@ export default function Header() {
                     {mobileExpandedCategory === cat.slug && (
                       <div className="bg-neutral-50 border-t border-neutral-200">
                         {cat.brands.map((brand) => (
-                          <Link key={brand.slug} href={`${getBasePath()}/brands/${brand.slug}`}
+                          <Link key={brand.slug} href={`${getBasePath()}/brand/${brand.slug}`}
                             className="block px-10 py-3 text-xs font-semibold tracking-widest uppercase text-neutral-400 hover:text-neutral-900 transition-colors border-b border-neutral-200 last:border-0"
                             onClick={() => setIsMenuOpen(false)}>
                             {brand.name}

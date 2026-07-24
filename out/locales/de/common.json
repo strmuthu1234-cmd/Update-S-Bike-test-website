@@ -1,0 +1,231 @@
+{
+  "navigation": {
+    "logo": "https://walkingpad-vergleich.s3.us-east-1.amazonaws.com/logo.png",
+    "treadmillReviews": "Exercise Bike Tests",
+    "brands": "Marken",
+    "guide": "Ratgeber",
+    "blog": "Blog",
+    "about": "Über uns"
+  },
+   "homepage": {
+    "heroTitle": "Experten-Test & Vergleiche – Heimtrainer",
+    "heroEyebrow": "Experten-geprüfte Exercise Bike Tests",
+    "heroHeadingLine1": "Finde deinen",
+    "heroHeadingLine2": "Perfekten",
+    "heroHeadingLine3": "Heimtrainer",
+    "heroSubtitle": "Unsere NASM- und ACE-zertifizierten Fitnessspezialisten testen jeden Heimtrainer unter realen Bedingungen bis ins Detail — von Trittfrequenz-Genauigkeit und Widerstandskalibrierung über Verarbeitungsqualität und Ergonomie bis hin zur tatsächlichen Performance im täglichen Einsatz. So treffen Sie eine sichere und fundierte Kaufentscheidung für Ihr Home-Gym.",
+    "heroCtaExplore": " Die besten Heimtrainer — Unser Experten-Fazit",
+    "heroCtaTesting": "Unser 6-Punkte-Qualitätsprotokoll ansehen",
+    "heroStatHoursTested": "Stunden getestet",
+    "heroStatModelsReviewed": "Modelle getestet",
+    "heroStatIndependent": "Unabhängig",
+    "expertOverview": {
+      "title": "Experten Übersicht",
+      "content": "Unser Team zertifizierter Fitness-Profis hat über 1.200 Stunden damit verbracht, walkingpad unter realen Bedingungen zu testen. Wir bewerten jedes Gerät durch rigorose Leistungstests, Langzeit-Haltbarkeitsbewertungen und Benutzererfahrungsanalysen. Jede Bewertung ist datengestützt und gewährleistet ehrliche, zuverlässige Informationen für die beste Kaufentscheidung."
+    },
+    "popularBrands": {
+      "title": "Beliebte Marken die wir testen",
+      "Subtitle": "Vertraut von den angesehensten Fitnessmarken der Branche."
+ 
+    },
+    "testingProcess": {
+      "title": "Wie wir Heimtrainer testen",
+      "speedTest": {
+        "title": "Leistungsfähigkeit & Widerstandsgenauigkeit",
+        "description": "Das Widerstandssystem jedes Bikes wird über sämtliche Stufen hinweg mit kalibrierten digitalen Drehmomentmessern und Kadenzsensoren geprüft. Dabei analysieren wir die Gleichmäßigkeit und Konstanz des Widerstands über den gesamten Bereich hinweg — entscheidend für effektives Intervalltraining und strukturierte Cardio-Workouts."
+      },
+      "inclineTest": {
+        "title": "Geräuschentwicklung & Laufruhe",
+        "description": "Die Lautstärke wird bei verschiedenen Intensitätsstufen mit professionellen Dezibelmessgeräten gemessen. So bewerten wir, wie gut sich das Bike für Wohnungen, gemeinschaftliche Wohnbereiche sowie frühe Morgen- oder späte Abendtrainings eignet, ohne andere zu stören."
+      },
+      "durabilityTest": {
+        "title": "Stabilität & Langzeit-Haltbarkeit",
+        "description": "Jeder Rahmen wird über mehrere Testeinheiten hinweg unter progressiver Belastung geprüft, um die langfristige Stabilität bei täglicher Nutzung zu bewerten. Dabei untersuchen wir Schweißnähte, Schraubverbindungen sowie die Rahmensteifigkeit bei unterschiedlichen Körpergewichten und Fahrpositionen."
+      },
+      "noiseTest": {
+        "title": "Technologie & Konnektivität",
+        "description": "Bluetooth-Funktion, ANT+-Kompatibilität, App-Integrationen (Zwift, Strava, Kinomap), Displayqualität, Herzfrequenzmessung und Reaktionsgeschwindigkeit der Konsole werden umfassend geprüft. Zusätzlich bestätigen wir die tatsächliche Kompatibilität mit führenden Fitnessplattformen."
+      },
+      "comfortTest": {
+        "title": "Sicherheitsstandards & Zertifizierungen",
+        "description": "CE-Zertifizierungen, maximale Nutzergewichte, rutschfeste Pedale, Zuverlässigkeit der Not-Stopp-Funktion sowie elektrische Sicherheitsstandards motorisierter Konsolen werden anhand aktueller europäischer und internationaler Fitnessgeräte-Richtlinien überprüft."
+      },
+      "passed": "Bestanden"
+    },
+    "expertOpinion": {
+      "title": "Experten Meinung",
+      "testimonial": "Nach über zehn Jahren praktischer Produkttests weiß ich: Der richtige Heimtrainer kann Ihre Fitnessroutine nachhaltig verändern — der falsche dagegen verstaubt oft schon nach wenigen Wochen. Nicht jedes Bike passt zu jedem Nutzer, und technische Datenblätter spiegeln selten die Realität wider. Genau deshalb sind unabhängige und gründliche Tests wie unsere so wichtig. Wir filtern Marketingversprechen, bezahlte Platzierungen und oberflächliche Bestenlisten heraus und liefern Bewertungen, auf die Sie sich wirklich verlassen können.",
+      "trainerName": "Dr. James Hartwell",
+      "trainerTitle": "Leitender Performance- & FitnessspezialistNASM- und ACE-zertifizierter Personal Trainer mit über 10 Jahren praktischer Erfahrung im Testen und Bewerten von Cardio- und Fitnessgeräten.",
+      "testedCount": "Über 60 Heimtrainer getestet"
+    },
+    "bestTreadmills": {
+      "title": "Die besten Heimtrainer für Zuhause Experten-Fazit & Vergleich",
+      "sportstech": {
+        "name": "Sportstech sWalk Lite ",
+        "description": "Hochwertiges Gerät mit überzeugender Leistung.",
+        "badge": "Testsieger"
+      },
+      "Citysports": {
+        "name": "Citysports CS-WP6",
+        "description": "Funktional und verlässlich für den Alltag.",
+        "badge": "Beste Wahl"
+      },
+      "kiddoza": {
+        "name": "kiddoza Under DeskPad",
+        "description": "Ultrakompakt, ideal fürs Büro.",
+        "badge": "Redaktions-Tipp"
+      },
+      "Superun": {
+        "name": "Superun B A06-С",
+        "description": "Gutes Preis-Leistungs-Verhältnis.",
+        "badge": "Bester Wert"
+      },
+      "Cursor": {
+        "name": "kiddoza Under DeskPad",
+        "description": "Leises, platzsparendes Laufband mit Einschränkungen",
+        "badge": "Redaktions-Tipp"
+      },
+      "Cazvian": {
+        "name": "Superun B A06-С",
+        "description": "KI-Walkingpad mit App-Zwang und Limit.",
+        "badge": "Bester Wert"
+      },
+      "buyNow": "Produkt ansehen"
+    },
+   "customerReviews": {
+  "title": "Ehrliches Nutzerfeedback unserer Leser",
+  "reviews": [
+    {
+      "description": "„Das sind die ausführlichsten Heimtrainer-Tests, die ich online gefunden habe. Besonders überzeugt hat mich, dass die Bewertungskriterien von Anfang an transparent erklärt werden. Dadurch versteht man wirklich, warum ein Bike eine bestimmte Bewertung erhält. Die ehrliche Auflistung von Vor- und Nachteilen hat mir geholfen, endlich das passende Modell zu finden.“"
+    },
+    {
+      "description": "„Vor dieser Website war ich komplett überfordert. Allein die Vergleichstabellen haben mir Stunden an Recherche erspart. Ich habe mich aufgrund des Tests für das Sportstech X150 entschieden und bin absolut zufrieden — nach drei Monaten läuft das Bike noch genauso ruhig wie am ersten Tag.“"
+    },
+    {
+      "description": "„Sie suchen ehrliche Fitnessgeräte-Bewertungen? Diese Plattform liefert professionelle und unabhängige Tests zu Heimtrainern, Ergometern und Home-Gym-Equipment. Die detaillierten Vergleichsberichte haben mir geholfen, nach wochenlanger Unsicherheit schnell das richtige Modell auszuwählen. Dank klarer Vor- und Nachteile, fundierter Expertenanalysen und nutzerorientierter Empfehlungen wurde die Kaufentscheidung einfach und vertrauenswürdig.“"
+    },
+    {
+      "description": "Ich schätze besonders, wie detailliert und realistisch diese Bewertungen für Heimfitnessgeräte geschrieben sind. Die meisten Websites erwähnen nur die Vorteile, aber hier werden auch die Schwächen klar angesprochen. Dadurch wirken die Tests glaubwürdig und ehrlich. Dank des Kaufratgebers habe ich das passende Ergometer für mein Budget und meinen Platz gefunden."
+    },
+    {
+      "description": "Das ist ohne Zweifel eine der besten Websites für Heimtrainer-Bewertungen, die ich bisher gefunden habe. Die Inhalte sind professionell, leicht verständlich und offensichtlich von Menschen geschrieben, die die Geräte tatsächlich getestet haben. Die detaillierten Vergleiche, Komfortanalysen und Preis-Leistungs-Bewertungen haben mir geholfen, einen teuren Fehlkauf zu vermeiden."
+    }
+  ]
+}
+ 
+  },
+  "guide": {
+    "title": "Der ultimative Kaufratgeber für Heimtrainer & Ergometer 2026",
+    "introduction": "Entdecken Sie die besten Heimtrainer und Ergometer des Jahres 2026. Unsere zertifizierten Fitness-Experten haben über 40 Upright Bikes, Liegeergometer, Spinning Bikes und Smart Bikes getestet. Erhalten Sie unabhängige Bewertungen, direkte Vergleiche und die exakten Kaufkriterien, die professionelle Trainer verwenden.",
+    "keyFeatures": {
+      "title": "Worauf Sie beim Kauf eines Heimtrainers achten sollten: 6 Expertenkriterien",
+      "motorPower": {
+        "title": " Widerstandssystem",
+        "description": "Magnetischer Widerstand sorgt für das leiseste und gleichmäßigste Fahrgefühl. Reibungswiderstand (Bremsbeläge) ist lauter, kommt jedoch häufig bei günstigen Spinning Bikes zum Einsatz. Elektromagnetischer Widerstand, wie er bei Smart Bikes von Peloton oder NordicTrack verwendet wird, passt sich automatisch an App-Workouts an. Prüfen Sie immer die Anzahl der Widerstandsstufen: 16 oder mehr Stufen sind ideal für progressives Training."
+      },
+      "inclineSettings": {
+        "title": "Rahmengeometrie & Fahrradtyp",
+        "description": "Upright Bikes simulieren die Sitzposition eines klassischen Fahrrads im Freien. Liegeergometer bieten Unterstützung für den unteren Rücken und eignen sich ideal für Rehabilitation oder gelenkschonendes Cardiotraining. Spinning Bikes bzw. Indoor-Cycling-Bikes bringen den Fahrer in eine nach vorne geneigte, sportliche Position, die sich besonders für HIIT eignet. Air Bikes arbeiten mit Luftwiderstand und beanspruchen zusätzlich die Oberkörpermuskulatur. Wählen Sie den Fahrradtyp passend zu Ihren Fitnesszielen und körperlichen Voraussetzungen."
+      },
+      "beltSize": {
+        "title": "Maximales Benutzergewicht & Rahmenstabilität",
+        "description": "Vergleichen Sie immer das maximale Benutzergewicht des Herstellers mit Ihrem eigenen Körpergewicht. Eine höhere Belastbarkeit weist in der Regel auf einen stabileren Stahlrahmen und hochwertigere Schweißnähte hin. Für eine lange Lebensdauer empfiehlt sich bei Spinning Bikes eine Schwungmasse von mindestens 25 kg sowie ein vollständig geschlossenes Antriebssystem zum Schutz vor Schweiß und Staub."
+      },
+      "weightCapacity": {
+        "title": "Verstellbarkeit von Sitz & Lenker",
+        "description": "Ein Heimtrainer, der nicht korrekt an Ihren Körper angepasst werden kann, verursacht unabhängig vom Preis Kniebeschwerden, Rückenprobleme und Sitzkomfort-Probleme. Bevorzugen Sie Modelle mit vierfach verstellbarem Sitz (hoch/runter sowie vor/zurück) und zwei- oder vierfach verstellbarem Lenker. Dadurch können Fahrer von ca. 155 cm bis 193 cm Körpergröße komfortabel trainieren."
+      },
+      "display": {
+        "title": "Lautstärke & Eignung für Wohnungen",
+        "description": "Wenn Sie früh morgens, spät abends oder in einer Wohnung trainieren möchten, ist die Geräuschentwicklung entscheidend. Riemenantrieb-Bikes liegen in unseren Tests bei unter 55 dB bei 80 U/min — vergleichbar mit einer normalen Unterhaltung. Kettenantriebe erreichen durchschnittlich 68–74 dB. Magnetische Widerstandssysteme sind insgesamt am leisesten und bleiben oft unter 45 dB."
+      },
+      "foldability": {
+        "title": " Konsole, Konnektivität & Smart-Funktionen",
+        "description": "Einsteigermodelle bieten einfache LED-Displays mit Informationen zu Geschwindigkeit, Zeit, Kalorien und Herzfrequenz. Geräte der Mittelklasse verfügen zusätzlich über Bluetooth zur Synchronisierung mit Apps wie Zwift, Apple Fitness+ oder Kinomap. Premium Smart Bikes besitzen 15–24 Zoll große HD-Touchscreens mit umfangreichen On-Demand-Trainingsbibliotheken. Prüfen Sie vor dem Kauf, ob für wichtige Funktionen ein kostenpflichtiges Abonnement erforderlich ist."
+      },
+      "cushioning": {
+        "title": "Polsterung & Komfort",
+        "description": "Multi-Zonen-Polsterungssysteme reduzieren Gelenkbelastung bei gleichzeitiger Stabilität."
+      }
+    },
+    "useCase": {
+      "title": "Der beste Heimtrainer für Ihre individuellen Anforderungen: Experten-Empfehlungen",
+      "beginners": {
+        "title": "Absolute Anfänger",
+        "description": "Wenn Sie neu im Indoor-Cycling sind, stehen Einfachheit, Komfort und Preis-Leistungs-Verhältnis im Vordergrund. Wählen Sie ein Bike mit mindestens 8 Widerstandsstufen, einem gepolsterten Sattel und einem gut ablesbaren Display für Geschwindigkeit, Zeit und Kalorien."
+      },
+      "runners": {
+        "title": "Hochintensives Intervalltraining (HIIT)",
+        "description": "Für HIIT-Training benötigen Sie ein Bike, das explosive Leistungsspitzen, schnelle Widerstandswechsel und hohe Trittfrequenzen ohne Wackeln oder störende Geräusche bewältigt. Achten Sie auf eine Schwungmasse von mindestens 18 kg, einen sportlichen Rennsattel und SPD-kompatible Pedale, falls Sie Klickschuhe verwenden möchten. Ein stabiler Stahlrahmen, ein fein regulierbarer Widerstandsknopf und eine Notbremsfunktion sind essenzielle Sicherheitsmerkmale."
+      },
+      "seniors": {
+        "title": "Ältere Erwachsene & gelenkschonendes Cardiotraining ",
+        "description": "Für ältere Menschen, Personen nach Gelenkersatzoperationen oder Nutzer mit chronischen Rückenproblemen eignet sich ein hochwertiges Liegeergometer mit tiefem Einstieg, großem gepolstertem Sitz mit Haltegriffen und einfacher Widerstandssteuerung per Tastendruck besonders gut. Diese Geräte ermöglichen ein sicheres und nachhaltiges Herz-Kreislauf-Training."
+      },
+      "homeGym": {
+        "title": "Kleine Räume & Wohnungen",
+        "description": "Bei begrenztem Platzangebot sollten kompakte Abmessungen, Transportrollen und Staumaße ebenso wichtig sein wie die Trainingsqualität. Ein gutes klappbares Upright Bike lässt sich auf etwa 60 × 45 cm zusammenfalten und vertikal im Schrank oder Flur verstauen. Für leichtes Cardiotraining am Schreibtisch oder Sofa eignet sich ein Pedaltrainer für unter den Tisch."
+      }
+    },
+    "comparisonTips": {
+      "title": "Wie wir Heimtrainer testen: Unsere praxisnahe Testmethodik",
+      "description": "Praxisnahe Tests bilden die Grundlage jeder Bewertung, die wir veröffentlichen. Inspiriert von Verbraucherteststandards führender unabhängiger Prüflabore in Großbritannien, den USA und Deutschland bewerten wir jedes Fitnessbike anhand von acht messbaren Kriterien. Unsere Ergebnisse werden von mindestens zwei zertifizierten Testern erstellt, mit Nutzerfeedback von mindestens fünf weiteren Testpersonen abgeglichen und aktualisiert, sobald ein Produkt wesentliche Änderungen erhält. Kein Hersteller erhält vorab Einblick in die Bewertungen, und keine geschäftliche Beziehung beeinflusst die Punktvergabe."
+    },
+    "faq": {
+      "title": "Häufig gestellte Fragen zu Heimtrainern – beantwortet von zertifizierten Fitness-Experten"
+    }
+  },
+  "blog": {
+    "title": "Fitness & Walkingpad Blog",
+    "introduction": "Experten-Einblicke, Trainingstipps und die neuesten Nachrichten in Fitness-Technologie und Walkingpad-Innovation.",
+    "readMore": "Weiterlesen"
+  },
+  "about": {
+    "abouthero": {
+      "title": "Über Uns — Ihre Experten für Heimtrainer",
+      "description": "Bei ExerciseBikeReviews.com kombinieren wir praxisnahe Tests mit fundiertem Branchenwissen, um Fahrern dabei zu helfen, sichere und informierte Kaufentscheidungen zu treffen. Unser Team aus zertifizierten Coaches, Radsport-Enthusiasten und Technologie-Spezialisten bewertet Heimtrainer für unterschiedlichste Einsatzbereiche – darunter Home-Gyms, Arbeitsplätze und kompakte urbane Wohnräume."
+    },
+    "howWeReview": {
+      "title": "Wie Wir Unsere Bewertungen Durchführen",
+      "description": "Unsere Bewertungen werden von unserem internen Team aus Fitnessingenieuren, Biomechanik-Spezialisten und zertifizierten Personal Trainern durchgeführt. Wir verlassen uns nicht ausschließlich auf Herstellerdatenblätter oder Marketingversprechen. Stattdessen montieren, testen, fahren und belasten wir jedes Modell bis an seine Grenzen, damit Sie vor Ihrer Investition ein ehrliches und vollständiges Gesamtbild erhalten.",
+      "point1": "Jedes Walking Pad wird auf Geräuschpegel, Langlebigkeit, Design und Komfort getestet — weil Zahlen auf einem Datenblatt nicht ausreichen.",
+      "point2": "Von Schreibtisch-Setups bis hin zu Heimfitnessbereichen testen wir Walkingpads dort, wo Sie sie tatsächlich nutzen.",
+      "point3": "Wir zeigen sowohl Stärken als auch Schwächen auf, damit Sie eine fundierte Entscheidung treffen können.",
+      "point4": "Wir beziehen Erkenntnisse von echten Nutzern ein und verbinden Expertenanalysen mit Alltagserfahrungen."
+    },
+    "reviewStandards": {
+      "title": "Unsere Test-Standards",
+      "performanceTesting": "Leistungsbasierte Tests",
+      "durabilityChecks": "Langzeit-Haltbarkeitsprüfungen",
+      "userFeedback": "Echtes Nutzer-Feedback",
+      "expertVerified": "Experten-verifizierte Ergebnisse",
+      "transparentScoring": "Transparentes Bewertungssystem"
+    },
+    "whoWeAre": {
+      "title": "Wer wir sind",
+      "description": "ExerciseBikeReviews.com wurde 2019 von einer Gruppe aus Fitness-Profis und Journalisten für Verbrauchertechnologie gegründet, die frustriert über den Mangel an ehrlichen und technisch fundierten Heimtrainer-Bewertungen im Internet waren. Zu viele Testseiten veröffentlichten lediglich kopierte Herstellertexte, undurchsichtige Affiliate-Rankings und keinerlei echte Praxistests. Genau das wollten wir ändern."
+    },
+    "ourTeam": {
+      "title": "Unser Team"
+    }
+  },
+  "brands": {
+    "title": "",
+    "overview": "Überblick",
+    "productDetails": "Produktdetails",
+    "prosAndCons": "Vorteile & Anwendungsbereiche",
+    "whatWeLike": "Was uns überzeugt ",
+    "whatWeDontLike": "Was kritisch bleibt",
+    "finalVerdict": "Fazit & Bewertung",
+    "userFeedback": "Nutzerfeedback",
+    "buyNow": "Produkt ansehen",
+    "buyOnAmazon": "Bei Amazon ansehen"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Ein Fehler ist aufgetreten",
+    "stars": "Sterne",
+    "rating": "Bewertung"
+  }
+}

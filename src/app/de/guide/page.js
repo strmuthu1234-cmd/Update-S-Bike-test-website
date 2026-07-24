@@ -6,11 +6,11 @@ import FAQ from '@/components/guide/FAQ';
 
 export async function generateMetadata() {
   return {
-    title: 'Exercise Bike Buying Ratgeber 2025 - Expert Tips & Advice',
-    description: 'Complete exercise bike buying Ratgeber with expert tips on motor power, belt size, incline settings, and more. Make the right choice for your fitness goals.',
-    keywords: 'exercise bike buying Ratgeber, exercise bike features, motor power, belt size, incline settings, home exercise bike advice',
+    title: 'Heimtrainer kaufen 2026: Der große Kaufratgeber',
+    description: 'Worauf beim Heimtrainer-Kauf achten? Zertifizierte Trainer erklären Widerstand, Schwungrad, Komfort und Smart-Features – mit Empfehlungen aus 40+ Tests.',
+    keywords: 'Heimtrainer kaufen, Heimtrainer Funktionen, Motorleistung, Riemenlänge, Steuereinstellungen, Heimtrainer Ratgeber',
     icons: {
-      icon: '/logo/Exercise Bikes Test Fav 1.png'
+      icon: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise+Bikes+Test+Fav+1.png'
         },
   };
 }

@@ -174,7 +174,8 @@
     "whatWeDontLike": "What We Don't Like",
     "finalVerdict": "Final Verdict",
     "userFeedback": "User Feedback",
-    "buyNow": "View Product"
+    "buyNow": "View Product",
+    "buyOnAmazon": "View on Amazon"
   },
   "common": {
     "loading": "Loading...",
@@ -183,3 +184,4 @@
     "rating": "Rating"
   }
 }
+ 

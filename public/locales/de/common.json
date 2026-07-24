@@ -26,7 +26,7 @@
     "popularBrands": {
       "title": "Beliebte Marken die wir testen",
       "Subtitle": "Vertraut von den angesehensten Fitnessmarken der Branche."
-
+ 
     },
     "testingProcess": {
       "title": "Wie wir Heimtrainer testen",
@@ -113,7 +113,7 @@
     }
   ]
 }
-
+ 
   },
   "guide": {
     "title": "Der ultimative Kaufratgeber für Heimtrainer & Ergometer 2026",
@@ -219,7 +219,8 @@
     "whatWeDontLike": "Was kritisch bleibt",
     "finalVerdict": "Fazit & Bewertung",
     "userFeedback": "Nutzerfeedback",
-    "buyNow": "Produkt ansehen"
+    "buyNow": "Produkt ansehen",
+    "buyOnAmazon": "Bei Amazon ansehen"
   },
   "common": {
     "loading": "Laden...",

@@ -4,11 +4,11 @@ import { Gauge, Mountain, Wrench, Volume2, Sparkles } from 'lucide-react';
 import Link from 'next/link';
 
 const testData = [
-  { id: 'speedTest',      icon: Gauge,    image: '/Test protocol/Test protocol 1.jpg' },
-  { id: 'durabilityTest', icon: Wrench,   image: '/Test protocol/Test protocol 7.jpg' },
-  { id: 'inclineTest',    icon: Mountain, image: '/Test protocol/Test protocol 3.jpg' },
-  { id: 'noiseTest',      icon: Volume2,  image: '/Test protocol/Test protocol 5.jpg' },
-  { id: 'comfortTest',    icon: Sparkles, image: '/Test protocol/Test protocol 6.jpg' },
+  { id: 'speedTest',      icon: Gauge,    image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+2.jpg' },
+  { id: 'durabilityTest', icon: Wrench,   image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+7.jpg' },
+  { id: 'inclineTest',    icon: Mountain, image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+3.jpg' },
+  { id: 'noiseTest',      icon: Volume2,  image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+5.jpg' },
+  { id: 'comfortTest',    icon: Sparkles, image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+6.jpg' },
 ];
 
 export default function TestingProcess() {

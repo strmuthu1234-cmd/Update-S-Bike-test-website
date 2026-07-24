@@ -6,11 +6,11 @@ import OurTeam from '@/components/about/OurTeam';
 
 export async function generateMetadata() {
   return {
-    title: 'Über uns - Experten Exercise Bike Team & Bewertungsstandards',
-    description: 'Erfahren Sie mehr über unser Expertenteam, rigorose Testmethodik und transparente Bewertungsstandards. Professionelle Laufband-Bewertungen, denen Sie vertrauen können.',
+    title: 'Wie wir Heimtrainer testen | Über unsere Experten',
+    description: 'Unser NASM- & ACE-zertifiziertes Team hat 60+ Heimtrainer nach einem 6-Punkte-Protokoll getestet: Leistung, Lautstärke, Komfort, Haltbarkeit und Sicherheit.',
     keywords: 'über Exercise Bike-Bewertungen, Experten-Test Team, Bewertungsmethodik, Fitnessgeräte Standards',
     icons: {
-      icon: '/logo/Exercise Bikes Test Fav 1.png'
+      icon: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise+Bikes+Test+Fav+1.png'
         },
   };
 }

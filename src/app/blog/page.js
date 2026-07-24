@@ -6,9 +6,9 @@ export async function generateMetadata() {
     description:
       'Expert insights, training tips, and the latest news in fitness technology and treadmill innovation. Stay updated with professional advice.',
     keywords:
-      'fitness blog, treadmill training, workout tips, fitness technology, running advice',
+      'Exercise Bikes Test, fitness blog, training, workout tips, fitness technology, running advice',
       icons: {
-        icon: '/logo/Exercise Bikes Test Fav 1.png'
+        icon: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise+Bikes+Test+Fav+1.png'
           },
   };
 }

@@ -6,41 +6,41 @@ import Link from 'next/link';
 const blogPosts = [
   {
     id: 1,
-    slug: 'best-treadmill-workouts-2025',
+    slug: 'indoor-exercise-bike-reviews-2026',
     title: {
-      en: 'Exercise Bike Reviews: Tested Indoor Cycling Advanced Bikes for Home Fitness Enthusiasts',
-      de: 'Heimtrainer-Testberichte: Getestete Advanced Indoor-Cycling-Bikes für Home-Fitness-Enthusiasten'
+      en: 'Indoor Exercise Bike Reviews: 5 Home Ergometers Tested for Everyday Fitness',
+      de: 'Heimtrainer im Test: 5 Ergometer für zu Hause und den Alltag geprüft'
     },
     excerpt: {
-      en: 'Indoor cycling has exploded in popularity over the last few years, and with good reason. Whether youre chasing serious performance gains, recovering from an injury, or simply trying to stay active without braving the elements, a quality exercise bike delivers an efficient, low-impact workout right in your home. But with dozens of models on the market, ranging from budget spinners to premium smart bikes, choosing the right one can feel overwhelming.We tested five of the most talked-about advanced indoor cycling bikes available today, evaluating them across ride feel, build quality, technology integration, display clarity, resistance accuracy, and overall value. Heres what we found.',
-      de: 'Indoor Cycling hat in den letzten Jahren enorm an Popularität gewonnen – und das aus gutem Grund. Egal, ob Sie gezielt Ihre Leistung steigern, sich von einer Verletzung erholen oder einfach aktiv bleiben möchten, ohne Wind und Wetter ausgesetzt zu sein: Ein hochwertiger Heimtrainer ermöglicht ein effizientes, gelenkschonendes Workout direkt zu Hause. Doch bei der Vielzahl an Modellen – von günstigen Spinning-Bikes bis hin zu Premium-Smartbikes – kann die Wahl schnell überwältigend wirken.Wir haben fünf der derzeit meistdiskutierten Advanced Indoor-Cycling-Bikes ausführlich getestet und hinsichtlich Fahrgefühl, Verarbeitungsqualität, Technologieintegration, Displayqualität, Widerstandsgenauigkeit und Gesamtwert bewertet. Hier sind unsere Ergebnisse.'
+      en: "Home cardio has quietly become one of the smartest buys in fitness. We put five of the most-asked-about home bikes through the same routine to see which one actually earns a permanent spot in the room.",
+      de: 'Cardio-Training zu Hause hat sich still und leise zu einer der klügsten Anschaffungen im Fitnessbereich entwickelt. Wir haben fünf der meistgefragten Heimtrainer derselben Routine unterzogen, um herauszufinden, welches Bike wirklich einen festen Platz im Zimmer verdient.'
     },
     date: {
-      en: 'Jan 15, 2025',
-      de: '15. Jan 2025'
+      en: 'Jan 15, 2026',
+      de: '15. Jan 2026'
     },
-    image: '/blog/Blog image 1.jpg'
+    image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/blog/Blog+image+1.jpg'
   },
   {
     id: 2,
-    slug: 'treadmill-maintenance-guide',
+    slug: 'best-exercise-bike-weight-loss',
     title: {
-      en: 'What Is the Best Exercise Bike for Weight Loss? Expert Guide',
-      de: 'Was ist das beste Heimtrainer-Fahrrad zum Abnehmen? Expertenratgeber'
+      en: 'Best Exercise Bike for Weight Loss 2026 (Tested)',
+      de: 'Bester Heimtrainer zum Abnehmen 2026 (Getestet)'
     },
     excerpt: {
       en: 'Finding the best exercise bike for weight loss is not simply about choosing the most expensive model or the bike with the largest digital screen. Effective fat-loss training depends on workout consistency, resistance quality, riding comfort, and the ability to maintain long-term cardiovascular activity. In professional fitness environments, experts evaluate indoor bikes through structured Exercise bike testing and review processes that examine performance, durability, ergonomics, and calorie-burning potential.',
       de: 'Das beste Heimtrainer-Fahrrad zum Abnehmen zu finden bedeutet nicht einfach, das teuerste Modell oder das Bike mit dem größten digitalen Bildschirm auszuwählen. Effektives Fettverbrennungstraining hängt von der Trainingskonstanz, der Qualität des Widerstandssystems, dem Fahrkomfort und der Fähigkeit ab, langfristig ein regelmäßiges Herz-Kreislauf-Training aufrechtzuerhalten. In professionellen Fitnessumgebungen bewerten Experten Indoor-Bikes durch strukturierte Test- und Bewertungsverfahren, bei denen Leistung, Haltbarkeit, Ergonomie und Kalorienverbrauch analysiert werden.'
     },
     date: {
-      en: 'Jan 10, 2025',
-      de: '10. Jan 2025'
+      en: 'Jan 10, 2026',
+      de: '10. Jan 2026'
     },
-    image: '/blog/Blog image 2.jpg'
+    image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/blog/Blog+image+2.jpg'
   },
   {
     id: 3,
-    slug: 'treadmill-motor-guide',
+    slug: 'best-exercise-bike-home-use',
     title: {
       en: 'Which Exercise Bike Is Best for Home Use? Reviews & Comparisons',
       de: 'Welches Heimtrainer-Fahrrad eignet sich am besten für zu Hause? Tests & Vergleiche'
@@ -50,10 +50,10 @@ const blogPosts = [
       de: 'Indoor-Cycling gehört heute zu den effektivsten Möglichkeiten, um zu Hause fit zu bleiben. Ganz gleich, ob Ihr Ziel Gewichtsverlust, bessere Ausdauer, Rehabilitation oder tägliche Fitness ist – die Wahl des richtigen Heimtrainers kann Ihr Trainingserlebnis erheblich verbessern. Doch da Upright Bikes, Spinning Bikes, Liegeergometer und smarte Fitness-Bikes miteinander konkurrieren, stellen sich viele Käufer dieselbe Frage: Welches Heimtrainer-Fahrrad ist am besten für den Heimgebrauch geeignet?'
     },
     date: {
-      en: 'Jan 5, 2025',
-      de: '5. Jan 2025'
+      en: 'Jan 5, 2026',
+      de: '5. Jan 2026'
     },
-    image: '/blog/Blog image 3.jpg'
+    image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/blog/Blog+image+3.jpg'
   }
 ];
 
