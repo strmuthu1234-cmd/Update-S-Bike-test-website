@@ -1,7 +1,1 @@
-{
-  "/de/page": "app/de/page.js",
-  "/de/testing/page": "app/de/testing/page.js",
-  "/de/reviews/page": "app/de/reviews/page.js",
-  "/page": "app/page.js",
-  "/de/brand/[slug]/page": "app/de/brand/[slug]/page.js"
-}
+{}
