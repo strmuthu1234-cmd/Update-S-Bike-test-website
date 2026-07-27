@@ -1,1 +1,10 @@
-{}
+{
+  "/not-found": "app/not-found.js",
+  "/de/reviews/page": "app/de/reviews/page.js",
+  "/de/page": "app/de/page.js",
+  "/reviews/page": "app/reviews/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/page": "app/page.js",
+  "/testing/page": "app/testing/page.js",
+  "/brand/[slug]/page": "app/brand/[slug]/page.js"
+}
