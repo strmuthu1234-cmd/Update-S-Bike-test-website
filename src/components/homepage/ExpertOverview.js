@@ -8,9 +8,9 @@ export default function ExpertOverview() {
   const locale = useLocale();
   const overviewGrade = getGermanGrade(4.9, locale);
   const stats = [
-    { icon: Clock, value: '1,200+', label: locale === 'de' ? 'Teststunden' : 'Hours Tested' },
-    { icon: Star, value: `Note ${overviewGrade.note} (${overviewGrade.label})`, label: locale === 'de' ? 'Durchschnittsnote' : 'Avg. Rating' },
-    { icon: BadgeCheck, value: '18+', label: locale === 'de' ? 'Getestete Modelle' : 'Models Tested' },
+    { icon: Clock, value: '1,200+', label: t('statHoursLabel') },
+    { icon: Star, value: `Note ${overviewGrade.note} (${overviewGrade.label})`, label: t('statRatingLabel') },
+    { icon: BadgeCheck, value: '18+', label: t('statModelsLabel') },
   ];
 
   return (
@@ -57,7 +57,7 @@ export default function ExpertOverview() {
         </div>
 
         {/* Attribution */}
-        <p className="text-center text-sm text-gray-400 mt-8">- Certified Fitness & Equipment Expert</p>
+        <p className="text-center text-sm text-gray-400 mt-8">{t('attribution')}</p>
       </div>
     </section>
   );

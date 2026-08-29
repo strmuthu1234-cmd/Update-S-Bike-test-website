@@ -4,6 +4,7 @@ import { useTranslations, useLocale } from "@/contexts/LanguageContext";
 
 export default function BrandFAQ({ brand }) {
   const t = useTranslations("guide.faq");
+  const tBrands = useTranslations("brands");
   const locale = useLocale();
   const [openItems, setOpenItems] = useState(new Set());
   const faqData = brand?.faq || [];
@@ -27,7 +28,7 @@ export default function BrandFAQ({ brand }) {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-2 bg-primary-100 text-primary-700 text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full mb-5">
-            FAQ
+            {tBrands('faqEyebrow')}
           </div>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3">
             {t("title")}

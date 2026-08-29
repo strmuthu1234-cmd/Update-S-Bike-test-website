@@ -1,0 +1,15 @@
+{
+  "trainer-main": {
+    "id": "trainer-main",
+    "name": "Dr. James Hartwell",
+    "imageId": "trainer.main",
+    "role": {
+      "en": "Lead Performance & Fitness Specialist",
+      "de": "Leitender Performance- & Fitnessspezialist"
+    },
+    "credentials": {
+      "en": "NASM and ACE dual-certified personal trainer with 10 years of hands-on experience testing and programming cardio fitness equipment.",
+      "de": "NASM- und ACE-zertifizierter Personal Trainer mit über 10 Jahren praktischer Erfahrung im Testen und Bewerten von Cardio- und Fitnessgeräten."
+    }
+  }
+}

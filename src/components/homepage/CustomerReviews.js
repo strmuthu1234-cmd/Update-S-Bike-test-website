@@ -2,13 +2,16 @@
 import { useState, useEffect } from 'react';
 import { useTranslations, useLocale } from '@/contexts/LanguageContext';
 import { getGermanGrade } from '@/utils/germanGrades';
+import { getImage } from '@/utils/images';
 
+// Reviewer identity (name/avatar) is not translatable content, so it stays here;
+// the review text itself comes from src/content/{en,de}/home.json (customerReviews.reviews).
 const reviewsData = [
-  { id: 1, name: 'Daniel R.',   rating: 5,   review: 'Durch die detaillierten Testberichte habe ich das perfekte Laufband gefunden. Die Empfehlung des Sportstech sWalk Lite war ein Volltreffer!', avatar: 'https://walkingpadassets.s3.us-east-1.amazonaws.com/images/customer/cus1.jpg' },
-  { id: 2, name: 'Emma L.',  rating: 5,   review: 'Very thorough reviews with real performance data. I appreciate the detailed testing process and honest pros/cons for each model.', avatar: 'https://walkingpadassets.s3.us-east-1.amazonaws.com/images/customer/cus2.webp' },
-  { id: 3, name: 'Thomas W.',  rating: 4.8, review: 'Great resource for treadmill comparisons. The buying guide was especially helpful for understanding what features matter most.', avatar: 'https://walkingpadassets.s3.us-east-1.amazonaws.com/images/customer/cus3.webp' },
-  { id: 4, name: 'Roman William  N.',          rating: 5,   review: "Professional and unbiased reviews. The team clearly knows what they're talking about. Saved me from buying the wrong treadmill!", avatar: 'https://walkingpadassets.s3.us-east-1.amazonaws.com/images/customer/cus4.webp' },
-  { id: 5, name: 'Kevin Petersion S.',       rating: 4.9, review: 'Comprehensive testing and easy-to-understand explanations. The noise level tests were particularly useful for my apartment.', avatar: 'https://walkingpadassets.s3.us-east-1.amazonaws.com/images/customer/cus5.jpg' },
+  { id: 1, name: 'Daniel R.',          rating: 5,   imageId: 'customerReview.1' },
+  { id: 2, name: 'Emma L.',            rating: 5,   imageId: 'customerReview.2' },
+  { id: 3, name: 'Thomas W.',          rating: 4.8, imageId: 'customerReview.3' },
+  { id: 4, name: 'Roman William N.',   rating: 5,   imageId: 'customerReview.4' },
+  { id: 5, name: 'Kevin Petersion S.', rating: 4.9, imageId: 'customerReview.5' },
 ];
 
 export default function CustomerReviews() {
@@ -16,7 +19,7 @@ export default function CustomerReviews() {
   const locale = useLocale();
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
-  const translatedReviews = t('reviews', { returnObjects: true });
+  const translatedReviews = t('reviews');
 
   useEffect(() => {
     if (!isAutoPlaying) return;
@@ -31,9 +34,6 @@ export default function CustomerReviews() {
     setIsAutoPlaying(false);
     setTimeout(() => setIsAutoPlaying(true), 12000);
   };
-
-  const review = reviewsData[currentIndex];
-  const text = translatedReviews?.[currentIndex]?.description || review.review;
 
   return (
     <section className="bg-[#0D0D0D] relative overflow-hidden border-t border-neutral-800">
@@ -64,7 +64,7 @@ export default function CustomerReviews() {
               style={{ transform: `translateX(-${currentIndex * 100}%)` }}
             >
               {reviewsData.map((r, index) => {
-                const reviewText = translatedReviews?.[index]?.description || r.review;
+                const reviewText = translatedReviews?.[index]?.description;
                 const grade = getGermanGrade(r.rating, locale);
                 return (
                   <div key={r.id} className="w-full flex-shrink-0 text-center px-3 sm:px-4 md:px-16">
@@ -95,7 +95,7 @@ export default function CustomerReviews() {
                     {/* Avatar + name */}
                     <div className="flex flex-col items-center gap-3">
                       <div className="w-14 h-14 overflow-hidden border border-neutral-700">
-                        <img src={r.avatar} alt={r.name} className="w-full h-full object-cover" />
+                        <img src={getImage(r.imageId)} alt={r.name} className="w-full h-full object-cover" />
                       </div>
                       <p className="text-neutral-300 font-semibold text-sm tracking-wide">{r.name}</p>
                     </div>

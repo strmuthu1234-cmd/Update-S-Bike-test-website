@@ -1,10 +1,11 @@
 import { getGermanGradeScale } from "@/utils/germanGrades";
+import { getContent } from "@/utils/content";
 
 export default function GermanGradeLegend({ locale = "en" }) {
   const scale = getGermanGradeScale(locale);
-  const title = locale === "de" ? "Bewertungsskala" : "Rating Scale";
-  const percentLabel = locale === "de" ? "PROZENT" : "PERCENT";
-  const evaluationLabel = locale === "de" ? "BEWERTUNG" : "EVALUATION";
+  const title = getContent(locale, 'common.gradeLegendTitle');
+  const percentLabel = getContent(locale, 'common.gradeLegendPercent');
+  const evaluationLabel = getContent(locale, 'common.gradeLegendEvaluation');
 
   return (
     <div className="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">

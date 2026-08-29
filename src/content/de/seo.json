@@ -1,0 +1,67 @@
+{
+  "home": {
+    "title": "Beste Heimtrainer 2026: Getestet & bewertet von Profis",
+    "description": "Wir haben 60+ Heimtrainer mit zertifizierten Fitness-Profis getestet. Vergleichen Sie geprüfte Bewertungen zu Leistung, Lautstärke, Komfort und Preis-Leistung.",
+    "keywords": "Heimtrainer Tests, Heimtrainer Bewertungen, beste Heimtrainer 2026, Fitnessgeräte Tests, Heimtrainer Kaufratgeber",
+    "canonical": "/de",
+    "ogTitle": "Heimtrainer Tests - Experten Heimtrainer Tests & Bewertungen 2026",
+    "ogDescription": "Unabhängige Heimtrainer-Bewertungen von zertifizierten Fitness-Profis",
+    "ogImageId": "brand.favicon"
+  },
+  "about": {
+    "title": "Wie wir Heimtrainer testen | Über unsere Experten",
+    "description": "Unser NASM- & ACE-zertifiziertes Team hat 60+ Heimtrainer nach einem 6-Punkte-Protokoll getestet: Leistung, Lautstärke, Komfort, Haltbarkeit und Sicherheit.",
+    "keywords": "über Exercise Bike-Bewertungen, Experten-Test Team, Bewertungsmethodik, Fitnessgeräte Standards",
+    "canonical": "/de/about",
+    "ogImageId": "brand.favicon"
+  },
+  "guide": {
+    "title": "Heimtrainer kaufen 2026: Der große Kaufratgeber",
+    "description": "Worauf beim Heimtrainer-Kauf achten? Zertifizierte Trainer erklären Widerstand, Schwungrad, Komfort und Smart-Features – mit Empfehlungen aus 40+ Tests.",
+    "keywords": "Heimtrainer kaufen, Heimtrainer Funktionen, Motorleistung, Riemenlänge, Steuereinstellungen, Heimtrainer Ratgeber",
+    "canonical": "/de/guide",
+    "ogImageId": "brand.favicon"
+  },
+  "testing": {
+    "title": "Heimtrainer Test 2026: Geprüfte Bewertungen im Überblick",
+    "description": "Ausführliche Heimtrainer-Reviews mit geprüften Bewertungen zu Widerstand, Lautstärke, Komfort und Haltbarkeit. So bewerten unsere zertifizierten Tester 2026.",
+    "keywords": "Heimtrainer Testkriterien, wie wir Heimtrainer bewerten, Testmethodik",
+    "canonical": "/de/testing",
+    "ogImageId": "brand.favicon"
+  },
+  "blog": {
+    "title": "Fitness & Exercise Bikes-Blog - Experten-Tipps & Trainingsberatung",
+    "description": "Experten-Einblicke, Trainingstipps und die neuesten Nachrichten in Fitness-Technologie und Heimtrainer-Innovation. Bleiben Sie auf dem Laufenden mit professioneller Beratung.",
+    "keywords": "Heimtrainer Test, Fitness Blog, Training, Workout Tipps, Fitness Technologie, Heimtrainer Ratgeber",
+    "canonical": "/de/blog",
+    "ogImageId": "brand.favicon"
+  },
+  "brand": {
+    "title": "Heimtrainer-Marken 2026: Getestet & verglichen",
+    "description": "Entdecken Sie jede Heimtrainer-Marke, die wir testen - Sportstech, Wenoker, MERACH, Toputure, DMASUN, Tretmann und VANNECT - mit geprüften Bewertungen je Modell.",
+    "keywords": "Heimtrainer Marken, Heimtrainer Hersteller, Fitnessgeräte Marken 2026",
+    "canonical": "/de/brand",
+    "ogImageId": "brand.favicon"
+  },
+  "reviews": {
+    "title": "Beste Smart-Heimtrainer 2026: Getestet & verglichen",
+    "description": "Welches Smart-Bike ist das beste? Profis vergleichen Watt-Genauigkeit, Fahrgefühl, Konnektivität und Preis-Leistung. Sehen Sie das Ranking der besten Modelle.",
+    "keywords": "Exercise Bike Tests 2026, beste Heimtrainer, Exercise Bike Vergleich, Fitnessgeräte Tests",
+    "canonical": "/de/reviews",
+    "ogImageId": "brand.favicon"
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung | Heimtrainer Test",
+    "description": "Wie wir Ihre Daten auf unserer unabhängigen Heimtrainer-Test-Plattform erfassen, nutzen und schützen – und welche Datenschutz-Rechte Ihnen zustehen.",
+    "keywords": "Datenschutz, Heimtrainer Test Datenschutz, Datenschutzerklärung, DSGVO",
+    "canonical": "/de/privacy",
+    "ogImageId": "brand.favicon"
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen | Heimtrainer Test",
+    "description": "Die Nutzungsbedingungen unserer unabhängigen Heimtrainer-Test-Plattform: Nutzung der Inhalte, Nutzerbeiträge, Haftung und anwendbares Recht.",
+    "keywords": "Nutzungsbedingungen, Heimtrainer Test AGB, allgemeine Geschäftsbedingungen",
+    "canonical": "/de/terms",
+    "ogImageId": "brand.favicon"
+  }
+}

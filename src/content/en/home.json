@@ -1,0 +1,72 @@
+{
+  "heroTitle": "Honest Reviews - Real User Feedback Smart Buying Decisions",
+  "heroEyebrow": "Expert-Verified Exercise Bike Tests",
+  "heroHeadingLine1": "Find Your",
+  "heroHeadingLine2": "Perfect",
+  "heroHeadingLine3": "Exercise Bike",
+  "heroSubtitle": "Our NASM and ACE-certified fitness specialists rigorously test every exercise bike - measuring cadence accuracy, resistance calibration, build durability, ergonomic comfort, and real-world performance - so you can make a confident, well-informed purchase for your home gym.",
+  "heroCtaExplore": "Best Exercise Bikes - Our Expert Verdict ",
+  "heroCtaTesting": "See Our Quality Protocol ",
+  "heroStatHoursTested": "Hours Tested",
+  "heroStatModelsReviewed": "Models Reviewed",
+  "heroStatIndependent": "Independent",
+  "expertOverview": {
+    "title": "Expert Overview",
+    "content": "Our team of certified fitness professionals has spent over 1,200 hours testing Exercise Bikes in real-world conditions. We evaluate each machine through rigorous performance tests, long-term durability assessments, and user experience analysis. Every review is backed by data, ensuring you get honest, reliable information to make the best purchase decision for your fitness goals.",
+    "statHoursLabel": "Hours Tested",
+    "statRatingLabel": "Avg. Rating",
+    "statModelsLabel": "Models Tested",
+    "attribution": "- Certified Fitness & Equipment Expert"
+  },
+  "popularBrands": {
+    "title": "Popular Brands We Test",
+    "Subtitle": "Trusted and independently reviewed by our certified fitness specialists across real-world home gym conditions."
+  },
+  "testingProcess": {
+    "title": "How We Test Exercise Bikes",
+    "speedTest": {
+      "title": "Performance & Resistance Accuracy ",
+      "description": "Each bike's resistance system is evaluated across all levels using calibrated digital torque meters and cadence sensors. We confirm smooth, consistent output throughout the full resistance range - essential for effective interval training and structured cardio programs."
+    },
+    "inclineTest": {
+      "title": "Operational Sound Control",
+      "description": "Sound output is measured at multiple intensity levels using professional-grade decibel meters to determine suitability for shared living spaces, apartments, and early-morning or late-night workouts without disturbing others."
+    },
+    "durabilityTest": {
+      "title": "Structural Strength & Durability",
+      "description": "Each frame undergoes progressive load testing over multiple sessions to assess long-term performance under heavy daily use. We examine weld quality, bolt integrity, and frame flex across different user weight categories and riding positions."
+    },
+    "noiseTest": {
+      "title": "Tech Integration & Connectivity",
+      "description": "Bluetooth connectivity, ANT+ compatibility, app integrations (Zwift, Strava, Kinomap), display clarity, heart rate monitoring accuracy, and console responsiveness are all thoroughly reviewed. We confirm real-world compatibility with leading fitness platforms."
+    },
+    "comfortTest": {
+      "title": "Safety Standards & Compliance",
+      "description": "CE certification status, maximum user weight thresholds, slip-resistant pedal design, emergency stop function reliability, and electrical safety compliance for motorized consoles are all verified against current European and international fitness equipment standards."
+    },
+    "passed": "Passed"
+  },
+  "expertOpinion": {
+    "title": "Expert Opinion",
+    "eyebrow": "Expert Voice",
+    "trainerImageAlt": "Expert Trainer",
+    "testimonial": "After a decade of hands-on testing, I know that the right exercise bike can genuinely transform your fitness routine - but the wrong one collects dust within weeks. Not every bike suits every rider, and not every spec sheet tells the truth. That's exactly why truly independent, rigorous reviews like the ones we produce here are so valuable. We cut through the manufacturer hype, the paid placements, and the generic listicles and give you something you can actually rely on to make the best possible investment.",
+    "testedCount": "Tested Over 60 Exercise Bikes "
+  },
+  "featuredProducts": {
+    "title": "Top Exercise Bikes for Home Fitness - Expert Verdict & Comparison",
+    "viewAllCta": "View All Reviews",
+    "buyNow": "View Product",
+    "testWinnerBadge": "Test Winner"
+  },
+  "customerReviews": {
+    "title": "User Reviews",
+    "reviews": [
+      { "description": "These are the most thorough reviews I've found anywhere online. What sets this site apart is that the testing criteria are explained up front, so I actually understand why a bike scores the way it does. The honest breakdown of pros and cons for each model helped me finally pick a bike that suits my needs perfectly." },
+      { "description": "I was completely overwhelmed before I found this site. The comparison tables alone saved me hours of research. I went with the Sportstech X150 on the strength of the review, and I couldn't be happier - it's been three months, and the bike is still as smooth as day one." },
+      { "description": "Looking for honest fitness equipment reviews? This platform provides professional and unbiased reviews of exercise bikes, ergometers, and home gym equipment. Their detailed comparison guides helped me quickly choose the right model after weeks of confusion between two products. The clear pros and cons, expert analysis, and user-focused recommendations made the buying decision simple and reliable. Perfect for anyone searching for trusted home fitness product reviews before purchasing." },
+      { "description": "I appreciate how detailed and realistic these home fitness equipment reviews are. Most websites only highlight the positives, but this platform clearly points out the drawbacks too, which made the reviews feel credible. After reading their buying guide, I chose the right ergometer for my budget and space." },
+      { "description": "This is easily one of the best exercise bike review websites I've come across. The content is professional, easy to understand, and clearly written by people who have actually tested the machines. The comparison breakdowns, comfort analysis, and value ratings helped me avoid making an expensive mistake." }
+    ]
+  }
+}

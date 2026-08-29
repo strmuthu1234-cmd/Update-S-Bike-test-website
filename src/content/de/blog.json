@@ -1,0 +1,36 @@
+{
+  "title": "Fitness & Exercise Bike Blog",
+  "introduction": "Experten-Einblicke, Trainingstipps und die neuesten Nachrichten in Fitness-Technologie und Heimtrainer-Innovation.",
+  "readMore": "Weiterlesen",
+  "listPage": {
+    "pageTitle": "Heimtrainer-Blog",
+    "pageSubtitle": "Entdecken Sie Experten-Workouts für Heimtrainer, Indoor-Cycling-Tipps, Cardio-Trainingsleitfäden und Regenerationsempfehlungen, die Sie bei Ihren Fitnesszielen zu Hause unterstützen.",
+    "readMoreCta": "Weiterlesen →"
+  },
+  "posts": [
+    {
+      "id": 1,
+      "slug": "indoor-exercise-bike-reviews-2026",
+      "title": "Heimtrainer im Test: 5 Ergometer für zu Hause und den Alltag geprüft",
+      "excerpt": "Cardio-Training zu Hause hat sich still und leise zu einer der klügsten Anschaffungen im Fitnessbereich entwickelt. Wir haben fünf der meistgefragten Heimtrainer derselben Routine unterzogen, um herauszufinden, welches Bike wirklich einen festen Platz im Zimmer verdient.",
+      "date": "15. Juli 2026",
+      "imageId": "blog.indoorExerciseBikeReviews2026"
+    },
+    {
+      "id": 2,
+      "slug": "best-exercise-bike-weight-loss",
+      "title": "Bester Heimtrainer zum Abnehmen 2026 (Getestet)",
+      "excerpt": "Das beste Heimtrainer-Fahrrad zum Abnehmen zu finden bedeutet nicht einfach, das teuerste Modell oder das Bike mit dem größten digitalen Bildschirm auszuwählen. Effektives Fettverbrennungstraining hängt von der Trainingskonstanz, der Qualität des Widerstandssystems, dem Fahrkomfort und der Fähigkeit ab, langfristig ein regelmäßiges Herz-Kreislauf-Training aufrechtzuerhalten. In professionellen Fitnessumgebungen bewerten Experten Indoor-Bikes durch strukturierte Test- und Bewertungsverfahren, bei denen Leistung, Haltbarkeit, Ergonomie und Kalorienverbrauch analysiert werden.",
+      "date": "10. Juli 2026",
+      "imageId": "blog.bestExerciseBikeWeightLoss"
+    },
+    {
+      "id": 3,
+      "slug": "best-exercise-bike-home-use",
+      "title": "Welches Heimtrainer-Fahrrad eignet sich am besten für zu Hause? Tests & Vergleiche",
+      "excerpt": "Indoor-Cycling gehört heute zu den effektivsten Möglichkeiten, um zu Hause fit zu bleiben. Ganz gleich, ob Ihr Ziel Gewichtsverlust, bessere Ausdauer, Rehabilitation oder tägliche Fitness ist – die Wahl des richtigen Heimtrainers kann Ihr Trainingserlebnis erheblich verbessern. Doch da Upright Bikes, Spinning Bikes, Liegeergometer und smarte Fitness-Bikes miteinander konkurrieren, stellen sich viele Käufer dieselbe Frage: Welches Heimtrainer-Fahrrad ist am besten für den Heimgebrauch geeignet?",
+      "date": "5. Juli 2026",
+      "imageId": "blog.bestExerciseBikeHomeUse"
+    }
+  ]
+}

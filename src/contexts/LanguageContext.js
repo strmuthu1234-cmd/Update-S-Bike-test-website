@@ -1,80 +1,19 @@
 'use client';
 import { createContext, useContext, useState, useEffect } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
+import { translations } from '@/utils/content';
 
 const LanguageContext = createContext();
-
-// Translation object placeholder
-let translations = {};
-
-// Function to load translations from public folder
-const loadTranslations = async () => {
-  try {
-    const [enResponse, deResponse] = await Promise.all([
-      fetch('/locales/en/common.json'),
-      fetch('/locales/de/common.json')
-    ]);
-
-    if (enResponse.ok && deResponse.ok) {
-      const [enData, deData] = await Promise.all([
-        enResponse.json(),
-        deResponse.json()
-      ]);
-      translations = {
-        en: enData,
-        de: deData
-      };
-    } else {
-      throw new Error('Failed to fetch translations');
-    }
-  } catch (error) {
-    console.warn('Failed to load translations, using fallback:', error);
-    translations = {
-      en: {
-        navigation: {
-          logo: "walkingpadreviews",
-          TreadmillReviews: "walkingpadreviews",
-          brands: "Brands",
-          guide: "Guide",
-          blog: "Blog",
-          about: "About"
-        },
-        homepage: {
-          heroTitle: "Honest Reviews. Real User Feedback. Smart Buying Decisions.",
-          heroSubtitle: "Independent reviews from certified fitness professionals who test every machine for performance, durability, and value."
-        }
-      },
-      de: {
-        navigation: {
-          logo: "GehpadTests",
-          TreadmillReviews: "GehpadTests",
-          brands: "Marken",
-          guide: "Ratgeber",
-          blog: "Blog",
-          about: "Über uns"
-        },
-        homepage: {
-          heroTitle: "Experten Gehpad Tests & Bewertungen",
-          heroSubtitle: "Unabhängige Bewertungen von zertifizierten Fitness-Profis, die jedes Gerät auf Leistung, Haltbarkeit und Wert testen."
-        }
-      }
-    };
-  }
-};
 
 export function LanguageProvider({ children, initialLocale = 'en' }) {
   const pathname = usePathname();
   const router = useRouter();
 
-  const [isTranslationsLoaded, setIsTranslationsLoaded] = useState(false);
+  // Content is bundled at build time (see src/utils/content.js), so it is always
+  // available synchronously - no fetch, no loading flash, no raw translation keys
+  // ever rendered before hydration.
+  const [isTranslationsLoaded] = useState(true);
   const [currentLocale, setCurrentLocale] = useState(initialLocale);
-
-  // Load translations on mount
-  useEffect(() => {
-    loadTranslations().then(() => {
-      setIsTranslationsLoaded(true);
-    });
-  }, []);
 
   // Determine and set locale on mount and pathname change
   useEffect(() => {
@@ -82,7 +21,7 @@ export function LanguageProvider({ children, initialLocale = 'en' }) {
       if (pathname?.startsWith('/de')) return 'de';
 
       if (typeof window !== 'undefined') {
-        const savedLocale = sessionStorage.getItem('Treadmill-locale');
+        const savedLocale = sessionStorage.getItem('site-locale');
         if (savedLocale && ['en', 'de'].includes(savedLocale)) {
           return savedLocale;
         }
@@ -93,12 +32,12 @@ export function LanguageProvider({ children, initialLocale = 'en' }) {
 
     const locale = determineLocale();
     setCurrentLocale(locale);
-    sessionStorage.setItem('Treadmill-locale', locale);
+    sessionStorage.setItem('site-locale', locale);
   }, [pathname]);
 
   const switchLanguage = (newLocale) => {
     if (typeof window !== 'undefined') {
-      sessionStorage.setItem('Treadmill-locale', newLocale);
+      sessionStorage.setItem('site-locale', newLocale);
       setCurrentLocale(newLocale);
 
       const currentPath = window.location.pathname;

@@ -1,0 +1,91 @@
+{
+  "abouthero": {
+    "title": "Über Uns - Ihre Experten für Heimtrainer",
+    "description": "Bei ExerciseBikeReviews.com kombinieren wir praxisnahe Tests mit fundiertem Branchenwissen, um Fahrern dabei zu helfen, sichere und informierte Kaufentscheidungen zu treffen. Unser Team aus zertifizierten Coaches, Radsport-Enthusiasten und Technologie-Spezialisten bewertet Heimtrainer für unterschiedlichste Einsatzbereiche – darunter Home-Gyms, Arbeitsplätze und kompakte urbane Wohnräume."
+  },
+  "howWeReview": {
+    "title": "Wie Wir Unsere Bewertungen Durchführen",
+    "description": "Unsere Bewertungen werden von unserem internen Team aus Fitnessingenieuren, Biomechanik-Spezialisten und zertifizierten Personal Trainern durchgeführt. Wir verlassen uns nicht ausschließlich auf Herstellerdatenblätter oder Marketingversprechen. Stattdessen montieren, testen, fahren und belasten wir jedes Modell bis an seine Grenzen, damit Sie vor Ihrer Investition ein ehrliches und vollständiges Gesamtbild erhalten.",
+    "point1": "Jeder Heimtrainer wird auf Geräuschpegel, Langlebigkeit, Design und Komfort getestet - weil Zahlen auf einem Datenblatt nicht ausreichen.",
+    "point2": "Von Schreibtisch-Setups bis hin zu Heimfitnessbereichen testen wir Heimtrainer dort, wo Sie sie tatsächlich nutzen.",
+    "point3": "Wir zeigen sowohl Stärken als auch Schwächen auf, damit Sie eine fundierte Entscheidung treffen können.",
+    "point4": "Wir beziehen Erkenntnisse von echten Nutzern ein und verbinden Expertenanalysen mit Alltagserfahrungen."
+  },
+  "reviewStandards": {
+    "title": "Unsere Test-Standards",
+    "performanceTesting": "Leistungsbasierte Tests",
+    "durabilityChecks": "Langzeit-Haltbarkeitsprüfungen",
+    "userFeedback": "Echtes Nutzer-Feedback",
+    "expertVerified": "Experten-verifizierte Ergebnisse",
+    "transparentScoring": "Transparentes Bewertungssystem",
+    "cards": [
+      {
+        "id": "resistanceTesting",
+        "title": "Widerstands- & Antriebssystem-Tests",
+        "content": "Wir analysieren jede Widerstandsstufe – magnetisch, reibungsbasiert, luftgestützt und elektromagnetisch – unter kontrollierten Bedingungen bei 60, 80 und 100 U/min. Dabei messen wir die Schwungmassen-Trägheit (in kg), die Linearität der Widerstandsstufen sowie die Laufruhe des Antriebssystems. Keine ausgelassenen Widerstandsstufen, keine verkürzten Testläufe."
+      },
+      {
+        "id": "structuralDurability",
+        "title": "Strukturelle Haltbarkeitsprüfungen",
+        "content": "Jeder Heimtrainer wird über seine angegebene Nutzerkapazität hinaus getestet und wiederholten Auf- und Abstiegen sowie aggressiven Widerstandswechseln ausgesetzt, um Monate täglicher Nutzung zu simulieren. Wir überprüfen Schweißnähte, Rahmenflex unter Belastung, die Stabilität der Sitzhalterung sowie die Belastungsgrenzen des Lenkers."
+      },
+      {
+        "id": "userFeedbackIntegration",
+        "title": "Verifizierte Integration von Nutzerfeedback",
+        "content": "Labordaten allein erzählen nicht die ganze Geschichte. Deshalb sammeln wir strukturierte Fahrprotokolle von fünf oder mehr Testpersonen – vom absoluten Anfänger bis zum fortgeschrittenen Intervalltrainer – und kombinieren deren qualitative Erfahrungen mit unseren quantitativen Ergebnissen. So spiegeln unsere Endbewertungen unterschiedliche reale Nutzerbedürfnisse wider und nicht nur die Meinung eines einzelnen Experten."
+      },
+      {
+        "id": "expertValidation",
+        "title": "Zertifizierte Expertenprüfung",
+        "content": "Jede Bewertung wird von mindestens zwei zertifizierten Spezialisten geprüft – einem Fitness-Experten und einem technischen Ingenieur. Dieser doppelte Prüfprozess minimiert Fehler, löst Bewertungsunterschiede auf und stellt sicher, dass persönliche Vorlieben einzelner Tester das Endergebnis nicht beeinflussen. Alle Prüfer verfügen über aktuelle professionelle Zertifizierungen in ihren jeweiligen Fachbereichen."
+      },
+      {
+        "id": "transparentDataDriven",
+        "title": "Transparente & datengestützte Bewertung",
+        "content": "Unsere Bewertungsmethodik ist vollständig dokumentiert und öffentlich einsehbar. Jede Kategorie besitzt eine definierte Gewichtung, und wir zeigen die einzelnen Teilbewertungen zusätzlich zur Gesamtpunktzahl an. Sie werden bei uns niemals eine unklare Gesamtbewertung sehen, ohne nachvollziehen zu können, wie diese zustande gekommen ist."
+      },
+      {
+        "id": "regularUpdates",
+        "title": "Regelmäßige Aktualisierungen & Nachtests",
+        "content": "Produkte verändern sich. Firmware-Updates können die Leistung smarter Heimtrainer verbessern oder verschlechtern. Preise ändern sich, und Hersteller tauschen manchmal Komponenten ohne Ankündigung aus. Deshalb testen wir jedes Produkt erneut, sobald wesentliche Änderungen vorgenommen werden, und aktualisieren unsere Bewertungen entsprechend – inklusive klar sichtbarem Aktualisierungsdatum auf jeder Testseite."
+      }
+    ]
+  },
+  "whoWeAre": {
+    "title": "Wer wir sind",
+    "description": "ExerciseBikeReviews.com wurde 2019 von einer Gruppe aus Fitness-Profis und Journalisten für Verbrauchertechnologie gegründet, die frustriert über den Mangel an ehrlichen und technisch fundierten Heimtrainer-Bewertungen im Internet waren. Zu viele Testseiten veröffentlichten lediglich kopierte Herstellertexte, undurchsichtige Affiliate-Rankings und keinerlei echte Praxistests. Genau das wollten wir ändern."
+  },
+  "ourTeam": {
+    "title": "Unser Team",
+    "members": [
+      {
+        "id": "trainer-main",
+        "name": "Dr. James Hartwell",
+        "role": "Leitender Performance- & Fitness-Spezialist",
+        "description": "NASM- und ACE-zertifizierter Personal Trainer mit 10 Jahren praktischer Erfahrung im Testen und Entwickeln von Cardio-Fitnessgeräten.",
+        "imageId": "trainer.main"
+      },
+      {
+        "id": "sarah-jon",
+        "name": "Dr. Sarah Jon",
+        "role": "Expertin für Sportbiomechanik & Verletzungsprävention",
+        "description": "PhD in Sportwissenschaft, spezialisiert auf Ganganalyse und Verletzungsprävention.",
+        "imageId": "team.sarahJon"
+      },
+      {
+        "id": "carlos-mendez",
+        "name": "Carlos Mendez",
+        "role": "Analyst für Maschinenbau & Strukturtechnik",
+        "description": "Maschinenbauingenieur mit 11 Jahren Erfahrung, spezialisiert auf Fitnessgeräte für Endverbraucher.",
+        "imageId": "team.carlosMendez"
+      },
+      {
+        "id": "aisha-thompson",
+        "name": "Aisha Thompson",
+        "role": "Expertin für Smart-Technologie & Connected Fitness",
+        "description": "Zertifizierte Personal Trainerin und Sporttechnologie-Journalistin mit umfassender Expertise in Connected-Fitness-Plattformen wie Peloton, iFIT, JRNY und Zwift-Integration.",
+        "imageId": "team.aishaThompson"
+      }
+    ]
+  }
+}

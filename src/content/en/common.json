@@ -1,0 +1,30 @@
+{
+  "navigation": {
+    "reviewsLabel": "Exercise Bike Tests",
+    "brands": "Brands",
+    "guide": "Guide",
+    "blog": "Blog",
+    "about": "About",
+    "switchToGerman": "Deutsch",
+    "switchToEnglish": "English",
+    "viewReviewsCta": "See Reviews"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "stars": "stars",
+    "rating": "Rating",
+    "gradeLegendTitle": "Rating Scale",
+    "gradeLegendPercent": "PERCENT",
+    "gradeLegendEvaluation": "EVALUATION"
+  },
+  "footer": {
+    "description": "Expert exercise bike reviews and performance testing from certified fitness professionals. Independent, research-backed evaluations to help you choose the best indoor cycling bike for your fitness goals, home gym setup, and budget.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "allRightsReserved": "All rights reserved.",
+    "tagline": "Independent reviews. Real-world testing. Honest recommendations."
+  }
+}

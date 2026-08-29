@@ -8,6 +8,10 @@ import LanguageInitializer from '@/components/LanguageInitializer'
 
 const inter = Inter({ subsets: ['latin'] })
 
+export const metadata = {
+  metadataBase: new URL('https://heimtrainer-vergleich.com'),
+}
+
 export default function RootLayout({children}) {
   return (
     <LayoutWrapper>

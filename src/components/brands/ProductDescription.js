@@ -1,9 +1,10 @@
 "use client";
 
-import { useLocale } from "@/contexts/LanguageContext";
+import { useLocale, useTranslations } from "@/contexts/LanguageContext";
 
 export default function ProductDescription({ brand }) {
   const locale = useLocale();
+  const t = useTranslations('brands');
 
   if (!brand?.productDescription) return null;
 
@@ -18,12 +19,12 @@ export default function ProductDescription({ brand }) {
 
           {/* Eyebrow */}
           <div className="inline-flex items-center gap-2 bg-primary-50 text-primary-700 text-[11px] sm:text-xs font-semibold uppercase tracking-wider px-3 sm:px-4 py-1 sm:py-1.5 rounded-full mb-4 sm:mb-5">
-            Description
+            {t('productDescription')}
           </div>
 
           {/* Heading */}
           <h2 className="text-lg sm:text-xl lg:text-3xl font-bold text-gray-900 mb-2 sm:mb-4 leading-tight">
-            Product Description
+            {t('productDescriptionHeading')}
           </h2>
 
           <div className="divider-emerald mb-4 sm:mb-6" />

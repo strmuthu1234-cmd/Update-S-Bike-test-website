@@ -3,6 +3,7 @@
 import { useTranslations } from '@/contexts/LanguageContext';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
+import { getImage } from '@/utils/images';
 
 const statKeys = [
   { value: '1,200+', labelKey: 'heroStatHoursTested' },
@@ -20,7 +21,7 @@ export default function HeroSection() {
       <div
         className="absolute inset-0 bg-no-repeat"
         style={{
-          backgroundImage: `url('https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Home-banner.jpg')`,
+          backgroundImage: `url('${getImage('home.hero.banner')}')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center 40%',
         }}
@@ -68,7 +69,7 @@ export default function HeroSection() {
 
         {/* CTAs */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-16 sm:mb-20 px-4 sm:px-0">
-          <Link href="/#best-treadmills" className="w-full sm:w-auto">
+          <Link href="/#featured-products" className="w-full sm:w-auto">
             <span className="btn-primary-light text-xs py-4 px-8 flex items-center justify-center gap-2 w-full sm:w-auto">
               {t('heroCtaExplore')}
               <ArrowRight className="w-4 h-4 flex-shrink-0" />

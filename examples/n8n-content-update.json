@@ -1,0 +1,55 @@
+{
+  "_comment": "Two example payload shapes n8n (or any automation) can send to update site content. There is no live API - each payload describes a JSON patch that a workflow step applies directly to the matching file in src/content or src/data (read file -> set path -> write file -> commit).",
+
+  "examplePageSectionUpdate": {
+    "pageId": "home",
+    "sectionId": "hero",
+    "language": "de",
+    "fields": {
+      "heroHeadingLine1": "Finde deinen",
+      "heroHeadingLine2": "Perfekten",
+      "heroHeadingLine3": "Heimtrainer",
+      "heroSubtitle": "Unsere zertifizierten Fitnessspezialisten testen jeden Heimtrainer unter realen Bedingungen."
+    },
+    "imageId": "home.hero.banner",
+    "_targetFile": "src/content/de/home.json",
+    "_note": "Each key in `fields` is set at the top level of home.json (the file IS the 'homepage' section for that language). `imageId` is informational here - to change the actual image, update src/data/image-map.json['home.hero.banner'] instead."
+  },
+
+  "exampleProductUpdate": {
+    "pageId": "brand",
+    "productId": "sportstechX150",
+    "language": "en",
+    "fields": {
+      "price": "179.00",
+      "rating": 4.8,
+      "badge": { "en": "Test Winner 2026", "de": "Testsieger 2026" }
+    },
+    "_targetFile": "src/data/products.json",
+    "_targetPath": "sportstechX150",
+    "_note": "`badge`, `price`, `rating` etc. are set directly on products.json['sportstechX150']. Fields that are language-paired (like `badge`) must always be sent as a complete { en, de } object, not a single string, so the other language isn't accidentally wiped."
+  },
+
+  "exampleBrandArticleUpdate": {
+    "pageId": "brand",
+    "productId": "sportstechX150",
+    "language": "de",
+    "sectionId": "verdict",
+    "value": "Aktualisierter Fazit-Text auf Deutsch.",
+    "_targetFile": "src/data/brands.json",
+    "_targetPath": "sportstechX150.verdict.de",
+    "_note": "Long-form review content (productDescription, targetAudience, comparisonContext, verdict, faq, userFeedback) lives in brands.json, keyed by the same productId. Only the requested language's sub-key is touched."
+  },
+
+  "exampleSeoUpdate": {
+    "pageId": "seo",
+    "page": "home",
+    "language": "en",
+    "fields": {
+      "title": "Best Exercise Bikes 2026: Expert-Tested Reviews & Ranks",
+      "description": "We tested 60+ exercise bikes with certified fitness pros."
+    },
+    "_targetFile": "src/content/en/seo.json",
+    "_targetPath": "home"
+  }
+}

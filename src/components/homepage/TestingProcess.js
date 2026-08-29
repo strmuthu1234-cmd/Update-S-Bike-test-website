@@ -2,13 +2,14 @@
 import { useTranslations } from '@/contexts/LanguageContext';
 import { Gauge, Mountain, Wrench, Volume2, Sparkles } from 'lucide-react';
 import Link from 'next/link';
+import { getImage } from '@/utils/images';
 
 const testData = [
-  { id: 'speedTest',      icon: Gauge,    image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+2.jpg' },
-  { id: 'durabilityTest', icon: Wrench,   image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+7.jpg' },
-  { id: 'inclineTest',    icon: Mountain, image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+3.jpg' },
-  { id: 'noiseTest',      icon: Volume2,  image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+5.jpg' },
-  { id: 'comfortTest',    icon: Sparkles, image: 'https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/Test+protocol/Test+protocol+6.jpg' },
+  { id: 'speedTest',      icon: Gauge,    imageId: 'home.testingProcess.speed' },
+  { id: 'durabilityTest', icon: Wrench,   imageId: 'home.testingProcess.durability' },
+  { id: 'inclineTest',    icon: Mountain, imageId: 'home.testingProcess.incline' },
+  { id: 'noiseTest',      icon: Volume2,  imageId: 'home.testingProcess.noise' },
+  { id: 'comfortTest',    icon: Sparkles, imageId: 'home.testingProcess.comfort' },
 ];
 
 export default function TestingProcess() {
@@ -37,7 +38,7 @@ export default function TestingProcess() {
             {/* Image side */}
             <div className="w-full lg:w-1/2 h-[200px] xs:h-[280px] sm:h-[380px] lg:h-auto lg:min-h-[500px] xl:min-h-[580px] overflow-hidden bg-neutral-100 relative flex-shrink-0">
               <img
-                src={test.image}
+                src={getImage(test.imageId)}
                 alt={t(`${test.id}.title`)}
                 className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
               />

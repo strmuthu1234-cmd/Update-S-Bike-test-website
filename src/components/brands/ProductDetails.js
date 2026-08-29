@@ -20,7 +20,7 @@ export default function ProductDetails({ brand }) {
           <div className="w-full aspect-square bg-white rounded-2xl shadow-card border border-gray-100 flex items-center justify-center p-4 sm:p-6">
             <img
               src={selectedImage}
-              alt="Selected"
+              alt={t("selectedImageAlt")}
               className="object-contain max-h-full max-w-full"
             />
           </div>
@@ -37,7 +37,7 @@ export default function ProductDetails({ brand }) {
               >
                 <img
                   src={img}
-                  alt={`Thumbnail ${idx + 1}`}
+                  alt={t("thumbnailAlt").replace("{n}", idx + 1)}
                   className="object-cover w-full h-full rounded-lg"
                 />
               </button>
@@ -47,7 +47,7 @@ export default function ProductDetails({ brand }) {
           {/* Features */}
           <div className="w-full bg-white rounded-2xl shadow-card border border-gray-100 flex flex-col overflow-hidden">
             <div className="bg-primary-600 px-5 py-3.5">
-              <h2 className="text-base font-bold text-white">Product Features</h2>
+              <h2 className="text-base font-bold text-white">{t('productFeatures')}</h2>
             </div>
             <div className="p-5">
               <FeatureList features={brand.features[locale]} />
@@ -70,7 +70,7 @@ export default function ProductDetails({ brand }) {
               >
                 <img
                   src={img}
-                  alt={`Exercise Bikes Test  ${idx + 1}`}
+                  alt={t("thumbnailAlt").replace("{n}", idx + 1)}
                   className="object-cover w-full h-full rounded-lg"
                 />
               </button>
@@ -81,7 +81,7 @@ export default function ProductDetails({ brand }) {
           <div className="w-full max-w-xs lg:max-w-md xl:max-w-lg aspect-square bg-white rounded-2xl shadow-card border border-gray-100 flex items-center justify-center p-6 sticky top-24 self-start">
             <img
               src={selectedImage}
-              alt="Selected"
+              alt={t("selectedImageAlt")}
               className="object-contain max-h-full max-w-full"
             />
           </div>
@@ -89,7 +89,7 @@ export default function ProductDetails({ brand }) {
           {/* Right: Features */}
           <div className="w-full max-w-xs lg:max-w-md xl:max-w-lg max-h-[600px] bg-white rounded-2xl shadow-card border border-gray-100 sticky top-24 self-start flex flex-col overflow-hidden">
             <div className="bg-primary-600 px-6 py-4">
-              <h2 className="text-lg font-bold text-white">Product Features</h2>
+              <h2 className="text-lg font-bold text-white">{t('productFeatures')}</h2>
             </div>
             <div className="p-6 overflow-y-auto flex-1">
               <FeatureList features={brand.features[locale]} />

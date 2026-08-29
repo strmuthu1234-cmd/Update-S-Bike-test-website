@@ -1,9 +1,10 @@
 "use client";
 
-import { useLocale } from "@/contexts/LanguageContext";
+import { useLocale, useTranslations } from "@/contexts/LanguageContext";
 
 export default function ConclusionEvaluation({ brand }) {
   const locale = useLocale();
+  const t = useTranslations('brands');
 
   if (!brand?.conclusionEvaluation) return null;
 
@@ -15,7 +16,7 @@ export default function ConclusionEvaluation({ brand }) {
     <section className="bg-white py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 border-t border-gray-100">
       <div className="max-w-5xl mx-auto flex flex-col items-center text-center">
         <div className="inline-flex items-center gap-2 bg-primary-50 text-primary-700 text-xs font-semibold uppercase tracking-wider px-3 sm:px-4 py-1 sm:py-1.5 rounded-full mb-4 sm:mb-5">
-          Conclusion
+          {t('conclusion')}
         </div>
 
         {data.title && (

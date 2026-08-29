@@ -1,11 +1,14 @@
 'use client';
 import { useTranslations, useLocale } from '@/contexts/LanguageContext';
 import { getGermanGrade } from '@/utils/germanGrades';
+import { getImage } from '@/utils/images';
+import { getTrainer } from '@/utils/trainers';
 
 export default function ExpertOpinion() {
   const t = useTranslations('homepage.expertOpinion');
   const locale = useLocale();
   const expertGrade = getGermanGrade(5, locale);
+  const trainer = getTrainer('trainer-main');
 
   return (
     <section className="flex flex-col lg:flex-row min-h-[400px] lg:min-h-[600px] border-t border-b border-neutral-200">
@@ -13,8 +16,8 @@ export default function ExpertOpinion() {
       {/* Left: full-bleed image */}
       <div className="relative lg:w-1/2 h-[280px] sm:h-[380px] lg:h-auto overflow-hidden bg-neutral-200">
         <img
-          src="https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/E-Bike+Tineer/Exercise-about-5.jpg"
-          alt="Expert Trainer"
+          src={getImage(trainer?.imageId)}
+          alt={t('trainerImageAlt')}
           className="absolute inset-0 w-full h-full object-cover object-top"
         />
         {/* Subtle bottom gradient */}
@@ -26,7 +29,7 @@ export default function ExpertOpinion() {
         <div className="max-w-lg w-full">
 
           {/* Eyebrow */}
-          <span className="eyebrow-dark block mb-4 sm:mb-8">Expert Voice</span>
+          <span className="eyebrow-dark block mb-4 sm:mb-8">{t('eyebrow')}</span>
 
           {/* Giant quote mark */}
           <div
@@ -44,8 +47,8 @@ export default function ExpertOpinion() {
           {/* Attribution - stack vertically on mobile, row on sm+ */}
           <div className="border-t border-neutral-800 pt-8 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 sm:gap-6">
             <div className="text-center sm:text-left">
-              <p className="text-white font-semibold text-base tracking-tight">{t('trainerName')}</p>
-              <p className="text-neutral-500 text-sm mt-1 tracking-wide">{t('trainerTitle')}</p>
+              <p className="text-white font-semibold text-base tracking-tight">{trainer?.name}</p>
+              <p className="text-neutral-500 text-sm mt-1 tracking-wide">{trainer?.role?.[locale]} – {trainer?.credentials?.[locale]}</p>
             </div>
 
             {/* Stars + badge - center on mobile, right on sm+ */}

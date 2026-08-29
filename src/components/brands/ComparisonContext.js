@@ -1,9 +1,10 @@
 "use client";
 
-import { useLocale } from "@/contexts/LanguageContext";
+import { useLocale, useTranslations } from "@/contexts/LanguageContext";
 
 export default function ComparisonContext({ brand }) {
   const locale = useLocale();
+  const t = useTranslations('brands');
 
   if (!brand?.comparisonContext) return null;
 
@@ -15,7 +16,7 @@ export default function ComparisonContext({ brand }) {
     <section className="bg-primary-50 py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8">
       <div className="max-w-4xl mx-auto flex flex-col items-center">
         <div className="inline-flex items-center gap-2 bg-primary-100 text-primary-700 text-xs font-semibold uppercase tracking-wider px-3 sm:px-4 py-1 sm:py-1.5 rounded-full mb-4 sm:mb-5">
-          Comparison
+          {t('comparisonEyebrow')}
         </div>
 
         {data.title && (

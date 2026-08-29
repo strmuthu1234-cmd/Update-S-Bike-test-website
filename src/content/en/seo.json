@@ -1,0 +1,67 @@
+{
+  "home": {
+    "title": "Best Exercise Bikes 2026: Expert-Tested Reviews & Ranks",
+    "description": "We tested 60+ exercise bikes with certified fitness pros. Compare verified scores for performance, noise, comfort and value to find the best home bike in 2026.",
+    "keywords": "Exercise Bike reviews, Exercise Bike testing, best Exercise Bikes 2026, fitness equipment reviews, Exercise Bike buying guide",
+    "canonical": "/",
+    "ogTitle": "Exercise Bike Reviews - Expert Exercise Bike Testing & Ratings 2026",
+    "ogDescription": "Independent Exercise Bike reviews from certified fitness professionals",
+    "ogImageId": "brand.favicon"
+  },
+  "about": {
+    "title": "How We Test Exercise Bikes | About Our Experts",
+    "description": "Our NASM- & ACE-certified team has tested 60+ exercise bikes using a 6-point real-world protocol covering performance, noise, comfort, durability and safety.",
+    "keywords": "about Exercise Bike reviews, expert testing team, review methodology, fitness equipment standards",
+    "canonical": "/about",
+    "ogImageId": "brand.favicon"
+  },
+  "guide": {
+    "title": "How to Choose an Exercise Bike: 2026 Buying Guide",
+    "description": "What should you look for in an exercise bike? Certified trainers explain resistance, flywheel, comfort and smart features, with picks from 40+ tested bikes.",
+    "keywords": "exercise bike buying guide, exercise bike features, motor power, belt size, incline settings, home exercise bike advice",
+    "canonical": "/guide",
+    "ogImageId": "brand.favicon"
+  },
+  "testing": {
+    "title": "Exercise Bike Reviews 2026: Verified Test Scores",
+    "description": "In-depth exercise bike reviews with lab-verified scores for resistance, noise, comfort and durability. See which models our certified testers rate best in 2026.",
+    "keywords": "exercise bike testing criteria, how we score exercise bikes, testing methodology",
+    "canonical": "/testing",
+    "ogImageId": "brand.favicon"
+  },
+  "blog": {
+    "title": "Fitness & Exercise Bikes Blog - Expert Tips & Training Advice",
+    "description": "Expert insights, training tips, and the latest news in fitness technology and exercise bike innovation. Stay updated with professional advice.",
+    "keywords": "Exercise Bikes Test, fitness blog, training, workout tips, fitness technology, exercise bike advice",
+    "canonical": "/blog",
+    "ogImageId": "brand.favicon"
+  },
+  "brand": {
+    "title": "Exercise Bike Brands 2026: Tested & Compared",
+    "description": "Browse every exercise bike brand we test - Sportstech, Wenoker, MERACH, Toputure, DMASUN, Tretmann and VANNECT - with certified scores for each model.",
+    "keywords": "exercise bike brands, exercise bike manufacturers, fitness equipment brands 2026",
+    "canonical": "/brand",
+    "ogImageId": "brand.favicon"
+  },
+  "reviews": {
+    "title": "Best Smart Exercise Bikes 2026: Tested & Compared",
+    "description": "Which smart exercise bike is best? Certified pros compare Sportstech, Peloton-class and more on power accuracy, ride feel, connectivity and value.",
+    "keywords": "Exercise Bike reviews 2026, best Exercise Bikes, Exercise Bike comparison, fitness equipment reviews",
+    "canonical": "/reviews",
+    "ogImageId": "brand.favicon"
+  },
+  "privacy": {
+    "title": "Privacy Policy | Exercise Bike Reviews",
+    "description": "How we collect, use and protect your data on our independent exercise bike testing and review platform, and the privacy choices and rights available to you.",
+    "keywords": "privacy policy, exercise bike reviews privacy, data protection, GDPR, CCPA",
+    "canonical": "/privacy",
+    "ogImageId": "brand.favicon"
+  },
+  "terms": {
+    "title": "Terms of Service | Exercise Bike Reviews",
+    "description": "The terms for using our independent exercise bike review platform: content use, user contributions, disclaimers, liability limits and governing law.",
+    "keywords": "terms of service, exercise bike reviews terms, terms and conditions",
+    "canonical": "/terms",
+    "ogImageId": "brand.favicon"
+  }
+}

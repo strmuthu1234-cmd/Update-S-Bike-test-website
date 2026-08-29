@@ -1,0 +1,72 @@
+{
+  "heroTitle": "Experten-Test & Vergleiche – Heimtrainer",
+  "heroEyebrow": "Experten-geprüfte Exercise Bike Tests",
+  "heroHeadingLine1": "Finde deinen",
+  "heroHeadingLine2": "Perfekten",
+  "heroHeadingLine3": "Heimtrainer",
+  "heroSubtitle": "Unsere NASM- und ACE-zertifizierten Fitnessspezialisten testen jeden Heimtrainer unter realen Bedingungen bis ins Detail - von Trittfrequenz-Genauigkeit und Widerstandskalibrierung über Verarbeitungsqualität und Ergonomie bis hin zur tatsächlichen Performance im täglichen Einsatz. So treffen Sie eine sichere und fundierte Kaufentscheidung für Ihr Home-Gym.",
+  "heroCtaExplore": " Die besten Heimtrainer - Unser Experten-Fazit",
+  "heroCtaTesting": "Unser Qualitätsprotokoll ansehen",
+  "heroStatHoursTested": "Stunden getestet",
+  "heroStatModelsReviewed": "Modelle getestet",
+  "heroStatIndependent": "Unabhängig",
+  "expertOverview": {
+    "title": "Experten Übersicht",
+    "content": "Unser Team zertifizierter Fitness-Profis hat über 1.200 Stunden damit verbracht, Heimtrainer unter realen Bedingungen zu testen. Wir bewerten jedes Gerät durch rigorose Leistungstests, Langzeit-Haltbarkeitsbewertungen und Benutzererfahrungsanalysen. Jede Bewertung ist datengestützt und gewährleistet ehrliche, zuverlässige Informationen für die beste Kaufentscheidung.",
+    "statHoursLabel": "Teststunden",
+    "statRatingLabel": "Durchschnittsnote",
+    "statModelsLabel": "Getestete Modelle",
+    "attribution": "- Zertifizierter Fitness- & Geräteexperte"
+  },
+  "popularBrands": {
+    "title": "Beliebte Marken die wir testen",
+    "Subtitle": "Vertraut von den angesehensten Fitnessmarken der Branche."
+  },
+  "testingProcess": {
+    "title": "Wie wir Heimtrainer testen",
+    "speedTest": {
+      "title": "Leistungsfähigkeit & Widerstandsgenauigkeit",
+      "description": "Das Widerstandssystem jedes Bikes wird über sämtliche Stufen hinweg mit kalibrierten digitalen Drehmomentmessern und Kadenzsensoren geprüft. Dabei analysieren wir die Gleichmäßigkeit und Konstanz des Widerstands über den gesamten Bereich hinweg - entscheidend für effektives Intervalltraining und strukturierte Cardio-Workouts."
+    },
+    "inclineTest": {
+      "title": "Geräuschentwicklung & Laufruhe",
+      "description": "Die Lautstärke wird bei verschiedenen Intensitätsstufen mit professionellen Dezibelmessgeräten gemessen. So bewerten wir, wie gut sich das Bike für Wohnungen, gemeinschaftliche Wohnbereiche sowie frühe Morgen- oder späte Abendtrainings eignet, ohne andere zu stören."
+    },
+    "durabilityTest": {
+      "title": "Stabilität & Langzeit-Haltbarkeit",
+      "description": "Jeder Rahmen wird über mehrere Testeinheiten hinweg unter progressiver Belastung geprüft, um die langfristige Stabilität bei täglicher Nutzung zu bewerten. Dabei untersuchen wir Schweißnähte, Schraubverbindungen sowie die Rahmensteifigkeit bei unterschiedlichen Körpergewichten und Fahrpositionen."
+    },
+    "noiseTest": {
+      "title": "Technologie & Konnektivität",
+      "description": "Bluetooth-Funktion, ANT+-Kompatibilität, App-Integrationen (Zwift, Strava, Kinomap), Displayqualität, Herzfrequenzmessung und Reaktionsgeschwindigkeit der Konsole werden umfassend geprüft. Zusätzlich bestätigen wir die tatsächliche Kompatibilität mit führenden Fitnessplattformen."
+    },
+    "comfortTest": {
+      "title": "Sicherheitsstandards & Zertifizierungen",
+      "description": "CE-Zertifizierungen, maximale Nutzergewichte, rutschfeste Pedale, Zuverlässigkeit der Not-Stopp-Funktion sowie elektrische Sicherheitsstandards motorisierter Konsolen werden anhand aktueller europäischer und internationaler Fitnessgeräte-Richtlinien überprüft."
+    },
+    "passed": "Bestanden"
+  },
+  "expertOpinion": {
+    "title": "Experten Meinung",
+    "eyebrow": "Expertenstimme",
+    "trainerImageAlt": "Experten-Trainer",
+    "testimonial": "Nach über zehn Jahren praktischer Produkttests weiß ich: Der richtige Heimtrainer kann Ihre Fitnessroutine nachhaltig verändern - der falsche dagegen verstaubt oft schon nach wenigen Wochen. Nicht jedes Bike passt zu jedem Nutzer, und technische Datenblätter spiegeln selten die Realität wider. Genau deshalb sind unabhängige und gründliche Tests wie unsere so wichtig. Wir filtern Marketingversprechen, bezahlte Platzierungen und oberflächliche Bestenlisten heraus und liefern Bewertungen, auf die Sie sich wirklich verlassen können.",
+    "testedCount": "Über 60 Heimtrainer getestet"
+  },
+  "featuredProducts": {
+    "title": "Die besten Heimtrainer für Zuhause – Experten-Fazit & Vergleich",
+    "viewAllCta": "Alle Bewertungen ansehen",
+    "buyNow": "Produkt ansehen",
+    "testWinnerBadge": "Testsieger"
+  },
+  "customerReviews": {
+    "title": "Ehrliches Nutzerfeedback unserer Leser",
+    "reviews": [
+      { "description": "„Das sind die ausführlichsten Heimtrainer-Tests, die ich online gefunden habe. Besonders überzeugt hat mich, dass die Bewertungskriterien von Anfang an transparent erklärt werden. Dadurch versteht man wirklich, warum ein Bike eine bestimmte Bewertung erhält. Die ehrliche Auflistung von Vor- und Nachteilen hat mir geholfen, endlich das passende Modell zu finden.“" },
+      { "description": "„Vor dieser Website war ich komplett überfordert. Allein die Vergleichstabellen haben mir Stunden an Recherche erspart. Ich habe mich aufgrund des Tests für das Sportstech X150 entschieden und bin absolut zufrieden - nach drei Monaten läuft das Bike noch genauso ruhig wie am ersten Tag.“" },
+      { "description": "„Sie suchen ehrliche Fitnessgeräte-Bewertungen? Diese Plattform liefert professionelle und unabhängige Tests zu Heimtrainern, Ergometern und Home-Gym-Equipment. Die detaillierten Vergleichsberichte haben mir geholfen, nach wochenlanger Unsicherheit schnell das richtige Modell auszuwählen. Dank klarer Vor- und Nachteile, fundierter Expertenanalysen und nutzerorientierter Empfehlungen wurde die Kaufentscheidung einfach und vertrauenswürdig.“" },
+      { "description": "Ich schätze besonders, wie detailliert und realistisch diese Bewertungen für Heimfitnessgeräte geschrieben sind. Die meisten Websites erwähnen nur die Vorteile, aber hier werden auch die Schwächen klar angesprochen. Dadurch wirken die Tests glaubwürdig und ehrlich. Dank des Kaufratgebers habe ich das passende Ergometer für mein Budget und meinen Platz gefunden." },
+      { "description": "Das ist ohne Zweifel eine der besten Websites für Heimtrainer-Bewertungen, die ich bisher gefunden habe. Die Inhalte sind professionell, leicht verständlich und offensichtlich von Menschen geschrieben, die die Geräte tatsächlich getestet haben. Die detaillierten Vergleiche, Komfortanalysen und Preis-Leistungs-Bewertungen haben mir geholfen, einen teuren Fehlkauf zu vermeiden." }
+    ]
+  }
+}

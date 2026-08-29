@@ -1,0 +1,36 @@
+{
+  "title": "Fitness & Exercise Bike Blog",
+  "introduction": "Expert insights, training tips, and the latest news in fitness technology and exercise bike innovation.",
+  "readMore": "Read More",
+  "listPage": {
+    "pageTitle": "Exercise Bike Blog",
+    "pageSubtitle": "Explore expert exercise bike workouts, indoor cycling tips, cardio training guides, and recovery advice to support your home fitness goals.",
+    "readMoreCta": "Read More →"
+  },
+  "posts": [
+    {
+      "id": 1,
+      "slug": "indoor-exercise-bike-reviews-2026",
+      "title": "Indoor Exercise Bike Reviews: 5 Home Ergometers Tested for Everyday Fitness",
+      "excerpt": "Home cardio has quietly become one of the smartest buys in fitness. We put five of the most-asked-about home bikes through the same routine to see which one actually earns a permanent spot in the room.",
+      "date": "July 15, 2026",
+      "imageId": "blog.indoorExerciseBikeReviews2026"
+    },
+    {
+      "id": 2,
+      "slug": "best-exercise-bike-weight-loss",
+      "title": "Best Exercise Bike for Weight Loss 2026 (Tested)",
+      "excerpt": "Finding the best exercise bike for weight loss is not simply about choosing the most expensive model or the bike with the largest digital screen. Effective fat-loss training depends on workout consistency, resistance quality, riding comfort, and the ability to maintain long-term cardiovascular activity. In professional fitness environments, experts evaluate indoor bikes through structured Exercise bike testing and review processes that examine performance, durability, ergonomics, and calorie-burning potential.",
+      "date": "July 10, 2026",
+      "imageId": "blog.bestExerciseBikeWeightLoss"
+    },
+    {
+      "id": 3,
+      "slug": "best-exercise-bike-home-use",
+      "title": "Which Exercise Bike Is Best for Home Use? Reviews & Comparisons",
+      "excerpt": "Indoor cycling has become one of the most effective ways to stay fit at home. Whether your goal is weight loss, cardio endurance, rehabilitation, or daily fitness maintenance, choosing the right exercise bike can make a major difference in your training experience. But with upright bikes, spin bikes, recumbent models, and smart fitness bikes all competing for attention, many buyers ask the same question: Which exercise bike is best for home use?",
+      "date": "July 5, 2026",
+      "imageId": "blog.bestExerciseBikeHomeUse"
+    }
+  ]
+}

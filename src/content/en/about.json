@@ -1,0 +1,91 @@
+{
+  "abouthero": {
+    "title": " About Us - Your Exercise Bike Experts",
+    "description": "At ExerciseBikeReviews.com, we combine hands-on testing with industry knowledge to help riders make confident choices. Our team of certified coaches, cycling fans, and tech specialists reviews exercise bikes designed for every environment, including home gyms, workplaces, and compact urban spaces."
+  },
+  "howWeReview": {
+    "title": "How We Conduct Assessments",
+    "description": "our in-house team of fitness engineers, biomechanics specialists, and certified personal trainers. We do not rely solely on manufacturer data sheets or marketing claims. Instead, we mount, pedal, adjust, and push every model to its limits so that you get an honest, complete picture before spending your hard-earned money.",
+    "point1": "Every exercise bike is tested for noise, durability, design, and comfort - because numbers on a spec sheet aren’t enough.",
+    "point2": "From under-desk office setups to home workout spaces, we test exercise bikes where you’ll actually use them.",
+    "point3": "We highlight both strengths and weaknesses, so you can make an informed choice without hidden surprises.",
+    "point4": "We include insights from real users, combining expert analysis with everyday experiences."
+  },
+  "reviewStandards": {
+    "title": "Our Review Standards",
+    "performanceTesting": "Performance-Based Testing",
+    "durabilityChecks": "Long-Term Durability Checks",
+    "userFeedback": "Real User Feedback",
+    "expertVerified": "Expert-Verified Results",
+    "transparentScoring": "Transparent Scoring System",
+    "cards": [
+      {
+        "id": "resistanceTesting",
+        "title": "Resistance & Drive System Testing",
+        "content": "We assess every resistance level, magnetic, friction, air, and electromagnetic, under controlled conditions at 60, 80, and 100 RPM. We measure flywheel inertia (in kg), resistance step linearity, and drive train smoothness: no skipped levels, no abbreviated test sessions. "
+      },
+      {
+        "id": "structuralDurability",
+        "title": "Structural Durability Checks",
+        "content": "Each bike is tested beyond its rated user capacity and subjected to repeated mounting, dismounting, and aggressive resistance changes to simulate months of daily use. We inspect welds, frame flex under load, seat clamp retention strength, and handlebar torque limits. "
+      },
+      {
+        "id": "userFeedbackIntegration",
+        "title": "Verified User Feedback Integration",
+        "content": "Lab data alone does not tell the full story. We gather structured ride diaries from five or more testers, ranging from complete beginners to advanced interval trainers, and synthesise their qualitative feedback with our quantitative scores. This ensures our final ratings reflect diverse real-world needs rather than a single experts preference."
+      },
+      {
+        "id": "expertValidation",
+        "title": "Certified Expert Validation",
+        "content": "Every review is cross-checked by at least two certified specialists, one fitness expert and one technical engineer. This dual-verification process catches errors, resolves discrepancies in scoring, and ensures that no single reviewers blind spots affect the final rating. All evaluators hold current professional certifications in their respective disciplines."
+      },
+      {
+        "id": "transparentDataDriven",
+        "title": "Transparent & Data-Driven Scoring",
+        "content": "Our scoring methodology is fully documented and publicly available. Each category carries a defined weighting, and we show the raw subscores alongside the composite rating. You will never see a vague overall score without understanding exactly how we arrived at it. "
+      },
+      {
+        "id": "regularUpdates",
+        "title": "Regular Review Updates & Re-Testing",
+        "content": "Products change. Firmware updates can improve or degrade smart bike performance. Prices shift. Manufacturers alter components without announcement. We re-test any product that receives a material change and update our scores accordingly, with a clear revision date displayed on every review page. "
+      }
+    ]
+  },
+  "whoWeAre": {
+    "title": "Who We Are",
+    "description": "ExerciseBikeReviews.com was founded in 2019 by a group of fitness professionals and consumer technology journalists who were frustrated by the lack of honest, technically rigorous exercise bike reviews on the internet. Too many review sites offered recycled manufacturer copy, undisclosed affiliate-first rankings, and no actual hands-on testing. We set out to change that."
+  },
+  "ourTeam": {
+    "title": "Our Team",
+    "members": [
+      {
+        "id": "trainer-main",
+        "name": "Dr. James Hartwell",
+        "role": "Lead Performance & Fitness Specialist",
+        "description": "NASM and ACE dual-certified personal trainer with 10 years of hands-on experience testing and programming cardio fitness equipment.",
+        "imageId": "trainer.main"
+      },
+      {
+        "id": "sarah-jon",
+        "name": "Dr. Sarah Jon",
+        "role": "Sports Biomechanics & Injury Prevention Expert",
+        "description": "PhD in Sports Biomechanics and research into lower-limb kinematics on stationary bikes.",
+        "imageId": "team.sarahJon"
+      },
+      {
+        "id": "carlos-mendez",
+        "name": "Carlos Mendez",
+        "role": "Mechanical & Structural Engineering Analyst",
+        "description": "Mechanical engineer with 11 years of experience specialising in consumer fitness hardware.",
+        "imageId": "team.carlosMendez"
+      },
+      {
+        "id": "aisha-thompson",
+        "name": "Aisha Thompson",
+        "role": "Smart Technology & Connected Fitness Reviewer",
+        "description": "Certified personal trainer and sports technology journalist with deep expertise in connected fitness platforms, including Peloton, iFIT, JRNY, and Zwift integration.",
+        "imageId": "team.aishaThompson"
+      }
+    ]
+  }
+}

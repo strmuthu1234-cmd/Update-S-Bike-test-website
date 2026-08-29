@@ -1,0 +1,30 @@
+{
+  "navigation": {
+    "reviewsLabel": "Exercise Bike Tests",
+    "brands": "Marken",
+    "guide": "Ratgeber",
+    "blog": "Blog",
+    "about": "Über uns",
+    "switchToGerman": "Deutsch",
+    "switchToEnglish": "English",
+    "viewReviewsCta": "Bewertungen"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Ein Fehler ist aufgetreten",
+    "stars": "Sterne",
+    "rating": "Bewertung",
+    "gradeLegendTitle": "Bewertungsskala",
+    "gradeLegendPercent": "PROZENT",
+    "gradeLegendEvaluation": "BEWERTUNG"
+  },
+  "footer": {
+    "description": "Expertenbewertungen und Leistungstests für Heimtrainer von zertifizierten Fitnessprofis. Unabhängige, fundierte Analysen helfen Ihnen dabei, das beste Indoor-Cycling-Bike für Ihre Fitnessziele, Ihr Home-Gym und Ihr Budget auszuwählen.",
+    "quickLinks": "Schnellzugriff",
+    "legal": "Rechtliches",
+    "privacyPolicy": "Datenschutz",
+    "termsOfService": "AGB",
+    "allRightsReserved": "Alle Rechte vorbehalten.",
+    "tagline": "Unabhängige Bewertungen. Praxistests unter realen Bedingungen. Ehrliche Empfehlungen."
+  }
+}

@@ -3,38 +3,21 @@ import { useState, useEffect } from 'react';
 import { useTranslations, useLocale, useLanguage } from '@/contexts/LanguageContext';
 import Link from 'next/link';
 import { usePathname, useSearchParams, useRouter } from 'next/navigation';
+import { getImage } from '@/utils/images';
+import { getProduct } from '@/utils/products';
+import comparisons from '@/data/comparisons.json';
 
-const brandCategories = [
-  {
-    name: 'XBike',
-    nameDE: 'XBike',
-    slug: 'amateur',
-    brands: [
-      { name: 'Sportstech X150', slug: 'sportstechX150' },
-      { name: 'Tretmann', slug: 'Tretmann' },
-      { name: 'VANNECT', slug: 'vannect' },
-      { name: 'MERACH 4-in-1 ', slug: 'merach4in1' },
-      { name: 'Toputure 5-in-1', slug: 'toputureErgometer' },
-    ]
-  },
-  {
-    name: 'SpeedBike',
-    nameDE: 'SpeedBike',
-    slug: 'advanced',
-    brands: [
-      { name: 'Sportstech SX175', slug: 'sportstechSX175 ' },
-      { name: 'Wenoker ', slug: 'wenoker' },
-      { name: 'Toputure', slug: 'Toputure' },
-      { name: 'MERACH ', slug: 'merach' },
-      { name: 'DMASUN', slug: 'dmasun' },
-    ]
-  }
-];
-
-const reviewCategories = [
-  { name: 'X-Bike', nameDE: 'X-Bike', slug: 'amateur' },
-  { name: 'Speed Bike', nameDE: 'Speed Bike', slug: 'advanced' }
-];
+// Nav categories and their brand lists are derived from comparisons.json /
+// products.json (the same source the comparison tables use) instead of a
+// separately hardcoded, drift-prone copy.
+const navCategories = ['amateur', 'advanced'].map((slug) => ({
+  slug,
+  name: comparisons[slug].name,
+  brands: comparisons[slug].productIds
+    .map((id) => getProduct(id))
+    .filter(Boolean)
+    .map((p) => ({ slug: p.id, name: `${p.brand} ${p.model}` })),
+}));
 
 export default function Header() {
   const t = useTranslations('navigation');
@@ -69,7 +52,6 @@ export default function Header() {
     return false;
   };
   const getBasePath = () => locale === 'de' ? '/de' : '';
-  const getCategoryName = (cat) => locale === 'de' ? cat.nameDE : cat.name;
 
   const toggleLanguage = () => {
     const newLocale = locale === 'en' ? 'de' : 'en';
@@ -114,7 +96,7 @@ export default function Header() {
           {/* Logo */}
           <Link href={`${getBasePath()}/`} className="flex items-center flex-shrink-0">
             <img
-              src="https://excercise-bike.s3.us-east-1.amazonaws.com/main-img/logo/Exercise-Bikes_Test_logo-+black.png"
+              src={getImage('brand.logoBlack')}
               className="h-10 w-auto md:h-14 lg:h-14 object-contain"
               // style={{ filter: 'brightness(0)' }}
               alt="Exercise Bikes Test Logo"
@@ -135,20 +117,20 @@ export default function Header() {
                   isActivePath('/reviews') ? 'text-neutral-900' : 'text-neutral-500 hover:text-neutral-900'
                 }`}
               >
-                {t('treadmillReviews')}
+                {t('reviewsLabel')}
                 <svg className={`w-3 h-3 transition-transform duration-200 ${isReviewsOpen ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="square" strokeLinejoin="miter" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
                 </svg>
               </button>
               <div className={`absolute left-0 top-full pt-2 transition-all duration-200 ${isReviewsOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'}`}>
                 <div className="bg-white border border-neutral-200 shadow-[0_8px_32px_rgba(0,0,0,0.10)] min-w-[220px]">
-                  {reviewCategories.map((cat) => (
+                  {navCategories.map((cat) => (
                     <Link
                       key={cat.slug}
                       href={`${getBasePath()}/reviews?category=${cat.slug}`}
                       className="block px-5 py-3 text-xs font-semibold tracking-widest uppercase text-neutral-500 hover:text-neutral-900 hover:bg-neutral-50 transition-colors border-b border-neutral-100 last:border-0"
                     >
-                      {getCategoryName(cat)}
+                      {cat.name[locale]}
                     </Link>
                   ))}
                 </div>
@@ -173,10 +155,10 @@ export default function Header() {
               </button>
               <div className={`absolute left-0 top-full pt-2 transition-all duration-200 ${isBrandsOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'}`}>
                 <div className="bg-white border border-neutral-200 shadow-[0_8px_32px_rgba(0,0,0,0.10)] min-w-[220px]">
-                  {brandCategories.map((cat) => (
+                  {navCategories.map((cat) => (
                     <div key={cat.slug} className="relative" onMouseEnter={() => setActiveCategory(cat.slug)}>
                       <div className="flex items-center justify-between px-5 py-3 text-xs font-semibold tracking-widest uppercase text-neutral-500 hover:text-neutral-900 hover:bg-neutral-50 cursor-pointer transition-colors border-b border-neutral-100 last:border-0">
-                        <span>{getCategoryName(cat)}</span>
+                        <span>{cat.name[locale]}</span>
                         <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="square" strokeWidth={2.5} d="M9 5l7 7-7 7" />
                         </svg>
@@ -254,18 +236,18 @@ export default function Header() {
                   onClick={() => setMobileExpandedReviews(!mobileExpandedReviews)}
                   className="flex items-center justify-between w-full px-4 py-3 text-xs font-semibold tracking-widest uppercase text-neutral-500 hover:text-neutral-900 hover:bg-neutral-50 transition-colors"
                 >
-                  <span>{t('treadmillReviews')}</span>
+                  <span>{t('reviewsLabel')}</span>
                   <svg className={`w-3 h-3 transition-transform ${mobileExpandedReviews ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="square" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
                   </svg>
                 </button>
                 {mobileExpandedReviews && (
                   <div className="bg-neutral-50 border-t border-neutral-200">
-                    {reviewCategories.map((cat) => (
+                    {navCategories.map((cat) => (
                       <Link key={cat.slug} href={`${getBasePath()}/reviews?category=${cat.slug}`}
                         className="block px-8 py-3 text-xs font-semibold tracking-widest uppercase text-neutral-400 hover:text-neutral-900 transition-colors border-b border-neutral-200 last:border-0"
                         onClick={() => setIsMenuOpen(false)}>
-                        {getCategoryName(cat)}
+                        {cat.name[locale]}
                       </Link>
                     ))}
                   </div>
@@ -275,13 +257,13 @@ export default function Header() {
               {/* Mobile Brands */}
               <div>
                 <div className="px-4 py-3 text-xs font-semibold tracking-widest uppercase text-neutral-400">{t('brands')}</div>
-                {brandCategories.map((cat) => (
+                {navCategories.map((cat) => (
                   <div key={cat.slug}>
                     <button
                       onClick={() => setMobileExpandedCategory(mobileExpandedCategory === cat.slug ? null : cat.slug)}
                       className="flex items-center justify-between w-full px-6 py-3 text-xs font-semibold tracking-widest uppercase text-neutral-500 hover:text-neutral-900 hover:bg-neutral-50 transition-colors"
                     >
-                      <span>{getCategoryName(cat)}</span>
+                      <span>{cat.name[locale]}</span>
                       <svg className={`w-3 h-3 transition-transform ${mobileExpandedCategory === cat.slug ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="square" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
                       </svg>
@@ -314,11 +296,11 @@ export default function Header() {
                   onClick={() => { toggleLanguage(); setIsMenuOpen(false); }}
                   className="block w-full text-center py-3 text-xs font-semibold tracking-widest uppercase text-neutral-500 border border-neutral-300 hover:text-neutral-900 hover:border-neutral-900 transition-colors"
                 >
-                  {locale === 'en' ? 'Deutsch' : 'English'}
+                  {locale === 'en' ? t('switchToGerman') : t('switchToEnglish')}
                 </button>
                 <Link href={`${getBasePath()}/reviews`} onClick={() => setIsMenuOpen(false)}>
                   <span className="block w-full text-center py-3 bg-neutral-900 text-white text-xs font-semibold tracking-widest uppercase hover:bg-neutral-700 transition-colors">
-                    {locale === 'en' ? 'See Reviews' : 'Bewertungen'}
+                    {t('viewReviewsCta')}
                   </span>
                 </Link>
               </div>
